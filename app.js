@@ -70,7 +70,11 @@ function render() {
   $('prev').disabled = idx === 0; $('next').disabled = idx >= queue.length - 1;
 }
 
-function answer(q, i) { state.answers[q.id] = i; save(); render(); }
+function answer(q, i) {
+  state.answers[q.id] = i;
+  if (!state.read.includes(q.id)) state.read.push(q.id);
+  save(); render();
+}
 function toggleRead(id) {
   const k = state.read.indexOf(id);
   k < 0 ? state.read.push(id) : state.read.splice(k, 1);
