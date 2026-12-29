@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einbürgerungstest – Sachsen-Anhalt</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Einbürgerungstest <small>300 Fragen + Sachsen-Anhalt</small></h1>
+  <div class="stats" id="stats" aria-live="polite"></div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="practice" role="tab">Üben</button>
+    <button class="tab" data-view="browse" role="tab">Suchen &amp; Durchsuchen</button>
+  </nav>
+</header>
+
+<main>
+  <section id="practice" class="view">
+    <div class="controls">
+      <label>Filter
+        <select id="filter">
+          <option value="all">Alle</option>
+          <option value="allgemein">Allgemein (1–300)</option>
+          <option value="sachsen-anhalt">Sachsen-Anhalt</option>
+          <option value="marked">Markiert</option>
+          <option value="wrong">Falsch beantwortet</option>
+          <option value="unanswered">Unbeantwortet</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="shuffle"> Zufällige Reihenfolge</label>
+      <button id="reset" class="ghost">Fortschritt zurücksetzen</button>
+    </div>
+
+    <article class="card" id="card" hidden>
+      <div class="card-head">
+        <span class="badge" id="label"></span>
+        <span class="pos" id="pos"></span>
+        <button id="mark" class="mark" aria-pressed="false" title="Markieren (M)">☆ Markieren</button>
+      </div>
+      <img id="qimg" class="qimg" alt="">
+      <p id="qtext" class="qtext"></p>
+      <ol class="answers" id="answers"></ol>
+      <div class="nav">
+        <button id="prev" class="ghost">← Zurück</button>
+        <span class="hint">Tasten: 1–4 Antwort · ← → Navigation · M markieren</span>
+        <button id="next">Weiter →</button>
+      </div>
+    </article>
+    <p id="empty" class="empty" hidden>Keine Fragen in diesem Filter.</p>
+  </section>
+
+  <section id="browse" class="view" hidden>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Suche: Stichwort oder Nummer …" autocomplete="off">
+      <select id="bfilter">
+        <option value="all">Alle</option>
+        <option value="allgemein">Allgemein</option>
+        <option value="sachsen-anhalt">Sachsen-Anhalt</option>
+        <option value="marked">Markiert</option>
+        <option value="wrong">Falsch</option>
+        <option value="unanswered">Unbeantwortet</option>
+      </select>
+    </div>
+    <p class="count" id="count"></p>
+    <ul class="list" id="list"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
