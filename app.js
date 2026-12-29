@@ -124,6 +124,30 @@ $('reset').onclick = () => {
     state = { answers: {}, marked: [], read: DEFAULT_READ.slice(), last: null }; save(); buildQueue();
   }
 };
+$('export').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }));
+  a.download = 'einbuergerungstest-fortschritt.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+$('importBtn').onclick = () => $('importFile').click();
+$('importFile').onchange = e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  f.text().then(txt => {
+    const d = JSON.parse(txt);
+    if (!d || typeof d !== 'object') throw new Error();
+    state = {
+      answers: d.answers && typeof d.answers === 'object' ? d.answers : {},
+      marked: Array.isArray(d.marked) ? d.marked : [],
+      read: Array.isArray(d.read) ? d.read : DEFAULT_READ.slice(),
+      last: d.last ?? null
+    };
+    save(); buildQueue(state.last);
+  }).catch(() => alert('Ungültige Fortschrittsdatei.'))
+    .finally(() => { e.target.value = ''; });
+};
 $('search').oninput = renderList; $('bfilter').onchange = renderList;
 document.addEventListener('keydown', e => {
   if (e.target.matches('input,select') || $('practice').hidden || !queue.length) return;
