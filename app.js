@@ -131,6 +131,18 @@ $('export').onclick = () => {
   a.click();
   URL.revokeObjectURL(a.href);
 };
+$('share').onclick = async () => {
+  const file = new File([JSON.stringify(state, null, 2)], 'einbuergerungstest-fortschritt.json', { type: 'application/json' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try {
+      await navigator.share({ files: [file], title: 'Einbürgerungstest Fortschritt' });
+    } catch (err) {
+      if (err.name !== 'AbortError') $('export').click();
+    }
+  } else {
+    $('export').click();
+  }
+};
 $('importBtn').onclick = () => $('importFile').click();
 $('importFile').onchange = e => {
   const f = e.target.files[0];
