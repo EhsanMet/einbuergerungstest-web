@@ -3,7 +3,7 @@
   "id": 1,
   "category": "allgemein",
   "label": "Frage 1",
-  "questionImage": "assets/images/q001.png",
+  "questionImage": null,
   "options": [
    {
     "text": "hier Religionsfreiheit gilt.",
@@ -23,13 +23,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In Deutschland dürfen Menschen offen eovas gegen die Regierung sagen, weil ..."
+  "questionText": "In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …",
+  "pictorial": false
  },
  {
   "id": 2,
   "category": "allgemein",
   "label": "Frage 2",
-  "questionImage": "assets/images/q002.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Geschichtsunterricht teilnimmt.",
@@ -49,13 +50,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am ."
+  "questionText": "In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am …",
+  "pictorial": false
  },
  {
   "id": 3,
   "category": "allgemein",
   "label": "Frage 3",
-  "questionImage": "assets/images/q003.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Alle Einwohner / Einwohnerinnen und der Staat müssen sich an die Gesetze halten.",
@@ -75,13 +77,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Deutschland ist ein Rechtsstaat. Was ist damit gemeint ?"
+  "questionText": "Deutschland ist ein Rechtsstaat. Was ist damit gemeint?",
+  "pictorial": false
  },
  {
   "id": 4,
   "category": "allgemein",
   "label": "Frage 4",
-  "questionImage": "assets/images/q004.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Waffenbesitz",
@@ -101,13 +104,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Recht gehört zu den Grundrechten in Deutschland?"
+  "questionText": "Welches Recht gehört zu den Grundrechten in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 5,
   "category": "allgemein",
   "label": "Frage 5",
-  "questionImage": "assets/images/q005.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Man darf Geld annehmen, wenn man dafür einen bestimmten Kandidaten / eine bestimmte Kandidatin wählt.",
@@ -127,13 +131,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wahlen in Deutschland sind frei. Was bedeutet das?"
+  "questionText": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+  "pictorial": false
  },
  {
   "id": 6,
   "category": "allgemein",
   "label": "Frage 6",
-  "questionImage": "assets/images/q006.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Volksgesetz",
@@ -153,13 +158,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie heißt die deutsche Verfassung ?"
+  "questionText": "Wie heißt die deutsche Verfassung?",
+  "pictorial": false
  },
  {
   "id": 7,
   "category": "allgemein",
   "label": "Frage 7",
-  "questionImage": "assets/images/q007.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Glaubens- und Gewissensfreiheit.",
@@ -179,13 +185,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches Recht gehört zu den Grundrechten, die nach der deutschen Veffassung garantiert werden? Das Recht auf ..."
+  "questionText": "Welches Recht gehört zu den Grundrechten, die nach der deutschen Verfassung garantiert werden? Das Recht auf …",
+  "pictorial": false
  },
  {
   "id": 8,
   "category": "allgemein",
   "label": "Frage 8",
-  "questionImage": "assets/images/q008.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Die Würde des Menschen ist unantastbar.",
@@ -205,13 +212,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was steht nicht im Grundgeset von Deutschland ?"
+  "questionText": "Was steht nicht im Grundgesetz von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 9,
   "category": "allgemein",
   "label": "Frage 9",
-  "questionImage": "assets/images/q009.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Schutz der Familie",
@@ -231,13 +239,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Grundrecht gilt in Deutschland nur für Ausländer / Ausländerinnen? Das Grundrecht auf ..."
+  "questionText": "Welches Grundrecht gilt in Deutschland nur für Ausländer / Ausländerinnen? Das Grundrecht auf …",
+  "pictorial": false
  },
  {
   "id": 10,
   "category": "allgemein",
   "label": "Frage 10",
-  "questionImage": "assets/images/q010.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Prügelstrafe",
@@ -257,13 +266,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist mit dem deutschen Grundgeset vereinbar ?"
+  "questionText": "Was ist mit dem deutschen Grundgesetz vereinbar?",
+  "pictorial": false
  },
  {
   "id": 11,
   "category": "allgemein",
   "label": "Frage 11",
-  "questionImage": "assets/images/q011.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Grundgesetz",
@@ -283,13 +293,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?"
+  "questionText": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+  "pictorial": false
  },
  {
   "id": 12,
   "category": "allgemein",
   "label": "Frage 12",
-  "questionImage": "assets/images/q012.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ja, wenn mehr als die Hälfte der Abgeordneten im Bundestag dafür sind.",
@@ -309,13 +320,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?"
+  "questionText": "Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?",
+  "pictorial": false
  },
  {
   "id": 13,
   "category": "allgemein",
   "label": "Frage 13",
-  "questionImage": "assets/images/q013.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die regierenden Parteien.",
@@ -335,7 +347,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Im Parlament steht der Begriff „Opposition\" für ..."
+  "questionText": "Im Parlament steht der Begriff „Opposition“ für …",
+  "pictorial": false
  },
  {
   "id": 14,
@@ -361,13 +374,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Meinungsfreiheit in Deutschland heißt zum Beispiel, dass ich"
+  "questionText": "Meinungsfreiheit in Deutschland heißt zum Beispiel, dass ich",
+  "pictorial": false
  },
  {
   "id": 15,
   "category": "allgemein",
   "label": "Frage 15",
-  "questionImage": "assets/images/q015.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Militärdienst",
@@ -387,13 +401,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was verbietet das deutsche Grundgeset?"
+  "questionText": "Was verbietet das deutsche Grundgesetz?",
+  "pictorial": false
  },
  {
   "id": 16,
   "category": "allgemein",
   "label": "Frage 16",
-  "questionImage": "assets/images/q016.png",
+  "questionImage": null,
   "options": [
    {
     "text": "bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen",
@@ -413,13 +428,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wann ist die Meinungsfreiheit in Deutschland eingeschränkt ?"
+  "questionText": "Wann ist die Meinungsfreiheit in Deutschland eingeschränkt?",
+  "pictorial": false
  },
  {
   "id": 17,
   "category": "allgemein",
   "label": "Frage 17",
-  "questionImage": "assets/images/q017.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Meinungsfreiheit der Einwohner und Einwohnerinnen.",
@@ -439,13 +455,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Die deutschen GeseZe verbieten ..."
+  "questionText": "Die deutschen Gesetze verbieten …",
+  "pictorial": false
  },
  {
   "id": 18,
   "category": "allgemein",
   "label": "Frage 18",
-  "questionImage": "assets/images/q018.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Unantastbarkeit der Menschenwürde",
@@ -465,13 +482,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches Grundrecht ist in Artikel 1 des Grundgesetes der Bundesrepublik Deutschland garantiert?"
+  "questionText": "Welches Grundrecht ist in Artikel 1 des Grundgesetzes der Bundesrepublik Deutschland garantiert?",
+  "pictorial": false
  },
  {
   "id": 19,
   "category": "allgemein",
   "label": "Frage 19",
-  "questionImage": "assets/images/q019.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Man darf sich seinen Wohnort selbst aussuchen.",
@@ -491,13 +509,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was versteht man unter dem Recht der „ Freizügigkeit\" in Deutschland?"
+  "questionText": "Was versteht man unter dem Recht der „Freizügigkeit“ in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 20,
   "category": "allgemein",
   "label": "Frage 20",
-  "questionImage": "assets/images/q020.png",
+  "questionImage": null,
   "options": [
    {
     "text": "tolerant.",
@@ -517,7 +536,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Eine Partei in Deutschland verfolgt das Ziel , eine Diktatur zu errichten. Sie ist dann ."
+  "questionText": "Eine Partei in Deutschland verfolgt das Ziel, eine Diktatur zu errichten. Sie ist dann …",
+  "pictorial": false
  },
  {
   "id": 21,
@@ -543,13 +563,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches ist das Wappen der Bundesrepublik Deutschland?"
+  "questionText": "Welches ist das Wappen der Bundesrepublik Deutschland?",
+  "pictorial": true
  },
  {
   "id": 22,
   "category": "allgemein",
   "label": "Frage 22",
-  "questionImage": "assets/images/q022.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Monarchie",
@@ -569,13 +590,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was für eine Staatsform hat Deutschland ?"
+  "questionText": "Was für eine Staatsform hat Deutschland?",
+  "pictorial": false
  },
  {
   "id": 23,
   "category": "allgemein",
   "label": "Frage 23",
-  "questionImage": "assets/images/q023.png",
+  "questionImage": null,
   "options": [
    {
     "text": "in kleinen Familienunternehmen beschäftigt.",
@@ -595,13 +617,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In Deutschland sind die meisten Erwerbstätigen ..."
+  "questionText": "In Deutschland sind die meisten Erwerbstätigen …",
+  "pictorial": false
  },
  {
   "id": 24,
   "category": "allgemein",
   "label": "Frage 24",
-  "questionImage": "assets/images/q024.png",
+  "questionImage": null,
   "options": [
    {
     "text": "14",
@@ -621,13 +644,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?"
+  "questionText": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 25,
   "category": "allgemein",
   "label": "Frage 25",
-  "questionImage": "assets/images/q025.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Elsass-Lothringen",
@@ -647,13 +671,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was ist kein Bundesland der Bundesrepublik Deutschland?"
+  "questionText": "Was ist kein Bundesland der Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 26,
   "category": "allgemein",
   "label": "Frage 26",
-  "questionImage": "assets/images/q026.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine kommunistische Republik.",
@@ -673,13 +698,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Deutschland ist ..."
+  "questionText": "Deutschland ist …",
+  "pictorial": false
  },
  {
   "id": 27,
   "category": "allgemein",
   "label": "Frage 27",
-  "questionImage": "assets/images/q027.png",
+  "questionImage": null,
   "options": [
    {
     "text": "ein sozialistischer Staat.",
@@ -699,13 +725,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Deutschland ist ..."
+  "questionText": "Deutschland ist …",
+  "pictorial": false
  },
  {
   "id": 28,
   "category": "allgemein",
   "label": "Frage 28",
-  "questionImage": "assets/images/q028.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Militär",
@@ -725,13 +752,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wer wählt in Deutschland die Abgeordneten zum Bundestag ?"
+  "questionText": "Wer wählt in Deutschland die Abgeordneten zum Bundestag?",
+  "pictorial": false
  },
  {
   "id": 29,
   "category": "allgemein",
   "label": "Frage 29",
-  "questionImage": "assets/images/q029.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Löwe",
@@ -751,13 +779,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welches Tier ist das Wappentier der Bundesrepublik Deutschland ?"
+  "questionText": "Welches Tier ist das Wappentier der Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 30,
   "category": "allgemein",
   "label": "Frage 30",
-  "questionImage": "assets/images/q030.png",
+  "questionImage": null,
   "options": [
    {
     "text": "regelmäßige Wahlen",
@@ -777,13 +806,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ist kein Merkmal unserer Demokratie ?"
+  "questionText": "Was ist kein Merkmal unserer Demokratie?",
+  "pictorial": false
  },
  {
   "id": 31,
   "category": "allgemein",
   "label": "Frage 31",
-  "questionImage": "assets/images/q031.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Einheit.",
@@ -803,13 +833,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland ."
+  "questionText": "Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland …",
+  "pictorial": false
  },
  {
   "id": 32,
   "category": "allgemein",
   "label": "Frage 32",
-  "questionImage": "assets/images/q032.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Gesetzgebung",
@@ -829,13 +860,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was ist keine staatliche Gewalt in Deutschland ?"
+  "questionText": "Was ist keine staatliche Gewalt in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 33,
   "category": "allgemein",
   "label": "Frage 33",
-  "questionImage": "assets/images/q033.png",
+  "questionImage": null,
   "options": [
    {
     "text": "sind Staat und Religionsgemeinschaften voneinander getrennt.",
@@ -855,13 +887,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welche Aussage ist richtig ? In Deutschland ."
+  "questionText": "Welche Aussage ist richtig? In Deutschland …",
+  "pictorial": false
  },
  {
   "id": 34,
   "category": "allgemein",
   "label": "Frage 34",
-  "questionImage": "assets/images/q034.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Demokratie",
@@ -881,13 +914,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was ist Deutschland nicht?"
+  "questionText": "Was ist Deutschland nicht?",
+  "pictorial": false
  },
  {
   "id": 35,
   "category": "allgemein",
   "label": "Frage 35",
-  "questionImage": "assets/images/q035.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Kirchensteuern",
@@ -907,13 +941,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Womit finanziert der deutsche Staat die Sozialversicherung ?"
+  "questionText": "Womit finanziert der deutsche Staat die Sozialversicherung?",
+  "pictorial": false
  },
  {
   "id": 36,
   "category": "allgemein",
   "label": "Frage 36",
-  "questionImage": "assets/images/q036.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Krankenversicherung",
@@ -933,13 +968,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welche Maßnahme schafft in Deutschland soziale Sicherheit ?"
+  "questionText": "Welche Maßnahme schafft in Deutschland soziale Sicherheit?",
+  "pictorial": false
  },
  {
   "id": 37,
   "category": "allgemein",
   "label": "Frage 37",
-  "questionImage": "assets/images/q037.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Erster Minister/ Erste Ministerin",
@@ -959,13 +995,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie werden die Regierungschefs / Regierungschefinnen der meisten Bundesländer in Deutschland genannt?"
+  "questionText": "Wie werden die Regierungschefs / Regierungschefinnen der meisten Bundesländer in Deutschland genannt?",
+  "pictorial": false
  },
  {
   "id": 38,
   "category": "allgemein",
   "label": "Frage 38",
-  "questionImage": "assets/images/q038.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Staatenverbund.",
@@ -985,13 +1022,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer ..."
+  "questionText": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer …",
+  "pictorial": false
  },
  {
   "id": 39,
   "category": "allgemein",
   "label": "Frage 39",
-  "questionImage": "assets/images/q039.png",
+  "questionImage": null,
   "options": [
    {
     "text": "einen eigenen Außenminister / eine eigene Außenministerin",
@@ -1011,13 +1049,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was hatjedes deutsche Bundesland?"
+  "questionText": "Was hat jedes deutsche Bundesland?",
+  "pictorial": false
  },
  {
   "id": 40,
   "category": "allgemein",
   "label": "Frage 40",
-  "questionImage": "assets/images/q040.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Völker, hört die Signale ...",
@@ -1037,13 +1076,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Mit welchen Worten beginnt die deutsche Nationalhymne ?"
+  "questionText": "Mit welchen Worten beginnt die deutsche Nationalhymne?",
+  "pictorial": false
  },
  {
   "id": 41,
   "category": "allgemein",
   "label": "Frage 41",
-  "questionImage": "assets/images/q041.png",
+  "questionImage": null,
   "options": [
    {
     "text": "weil dadurch die unterschiedlichen Meinungen der Bürger und Bürgerinnen vertreten werden",
@@ -1063,13 +1103,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Warum gibt es in einer Demokratie mehr als eine Partei ?"
+  "questionText": "Warum gibt es in einer Demokratie mehr als eine Partei?",
+  "pictorial": false
  },
  {
   "id": 42,
   "category": "allgemein",
   "label": "Frage 42",
-  "questionImage": "assets/images/q042.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Regierung",
@@ -1089,13 +1130,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer beschließt in Deutschland ein neues Geset ?"
+  "questionText": "Wer beschließt in Deutschland ein neues Gesetz?",
+  "pictorial": false
  },
  {
   "id": 43,
   "category": "allgemein",
   "label": "Frage 43",
-  "questionImage": "assets/images/q043.png",
+  "questionImage": null,
   "options": [
    {
     "text": "wenn ihr Wahlkampf zu teuer ist",
@@ -1115,13 +1157,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann kann in Deutschland eine Partei verboten werden?"
+  "questionText": "Wann kann in Deutschland eine Partei verboten werden?",
+  "pictorial": false
  },
  {
   "id": 44,
   "category": "allgemein",
   "label": "Frage 44",
-  "questionImage": "assets/images/q044.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Abgeordnete des EU-Parlaments",
@@ -1141,13 +1184,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wen kann man als Bürger / Bürgerin in Deutschland nicht direkt wählen?"
+  "questionText": "Wen kann man als Bürger / Bürgerin in Deutschland nicht direkt wählen?",
+  "pictorial": false
  },
  {
   "id": 45,
   "category": "allgemein",
   "label": "Frage 45",
-  "questionImage": "assets/images/q045.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sozialversicherung",
@@ -1167,13 +1211,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Zu welcher Versicherung gehört die Pflegeversicherung ?"
+  "questionText": "Zu welcher Versicherung gehört die Pflegeversicherung?",
+  "pictorial": false
  },
  {
   "id": 46,
   "category": "allgemein",
   "label": "Frage 46",
-  "questionImage": "assets/images/q046.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Er baut Straßen und Schulen.",
@@ -1193,13 +1238,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Der deutsche Staat hat viele Aufgaben . Welche Aufgabe gehört dazu?"
+  "questionText": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört dazu?",
+  "pictorial": false
  },
  {
   "id": 47,
   "category": "allgemein",
   "label": "Frage 47",
-  "questionImage": "assets/images/q047.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Er bezahlt für alle Staatsangehörigen Urlaubsreisen.",
@@ -1219,13 +1265,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Der deutsche Staat hat viele Aufgaben . Welche Aufgabe gehört nicht dazu?"
+  "questionText": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?",
+  "pictorial": false
  },
  {
   "id": 48,
   "category": "allgemein",
   "label": "Frage 48",
-  "questionImage": "assets/images/q048.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundesrat",
@@ -1245,13 +1292,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?"
+  "questionText": "Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?",
+  "pictorial": false
  },
  {
   "id": 49,
   "category": "allgemein",
   "label": "Frage 49",
-  "questionImage": "assets/images/q049.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Lehrer und Lehrerinnen",
@@ -1271,13 +1319,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer bestimmt in Deutschland die Schulpolitik ?"
+  "questionText": "Wer bestimmt in Deutschland die Schulpolitik?",
+  "pictorial": false
  },
  {
   "id": 50,
   "category": "allgemein",
   "label": "Frage 50",
-  "questionImage": "assets/images/q050.png",
+  "questionImage": null,
   "options": [
    {
     "text": "freie Zentralwirtschaft.",
@@ -1297,13 +1346,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Die Wirtschaftsform in Deutschland nennt man ..."
+  "questionText": "Die Wirtschaftsform in Deutschland nennt man …",
+  "pictorial": false
  },
  {
   "id": 51,
   "category": "allgemein",
   "label": "Frage 51",
-  "questionImage": "assets/images/q051.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Menschen sich kritisch über die Regierung äußern können.",
@@ -1323,13 +1373,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Zu einem demokratischen Rechtsstaat gehört es nicht, dass ..."
+  "questionText": "Zu einem demokratischen Rechtsstaat gehört es nicht, dass …",
+  "pictorial": false
  },
  {
   "id": 52,
   "category": "allgemein",
   "label": "Frage 52",
-  "questionImage": "assets/images/q052.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Volke aus.",
@@ -1349,13 +1400,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was bedeutet „ Volkssouveränität\"? Alle Staatsgewalt geht vom ."
+  "questionText": "Was bedeutet „Volkssouveränität“? Alle Staatsgewalt geht vom …",
+  "pictorial": false
  },
  {
   "id": 53,
   "category": "allgemein",
   "label": "Frage 53",
-  "questionImage": "assets/images/q053.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Der Staat hat Recht.",
@@ -1375,13 +1427,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet „ Rechtsstaat\" in Deutschland?"
+  "questionText": "Was bedeutet „Rechtsstaat“ in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 54,
   "category": "allgemein",
   "label": "Frage 54",
-  "questionImage": "assets/images/q054.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Legislative",
@@ -1401,7 +1454,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist keine staatliche Gewalt in Deutschland ?"
+  "questionText": "Was ist keine staatliche Gewalt in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 55,
@@ -1427,13 +1481,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was zeigt dieses Bild ?"
+  "questionText": "Was zeigt dieses Bild?",
+  "pictorial": true
  },
  {
   "id": 56,
   "category": "allgemein",
   "label": "Frage 56",
-  "questionImage": "assets/images/q056.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Pfarramt",
@@ -1453,13 +1508,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welches Amt gehört in Deutschland zur Gemeindeverwaltung ?"
+  "questionText": "Welches Amt gehört in Deutschland zur Gemeindeverwaltung?",
+  "pictorial": false
  },
  {
   "id": 57,
   "category": "allgemein",
   "label": "Frage 57",
-  "questionImage": "assets/images/q057.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der / die älteste Abgeordnete im Parlament",
@@ -1479,13 +1535,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wer wird meistens zum Präsidenten/ zur Präsidentin des Deutschen Bundestages gewählt?"
+  "questionText": "Wer wird meistens zum Präsidenten/ zur Präsidentin des Deutschen Bundestages gewählt?",
+  "pictorial": false
  },
  {
   "id": 58,
   "category": "allgemein",
   "label": "Frage 58",
-  "questionImage": "assets/images/q058.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Präsident / die Präsidentin des Bundesverfassungsgerichtes",
@@ -1505,7 +1562,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer ernennt in Deutschland die Minister / die Ministerinnen der Bundesregierung?"
+  "questionText": "Wer ernennt in Deutschland die Minister / die Ministerinnen der Bundesregierung?",
+  "pictorial": false
  },
  {
   "id": 59,
@@ -1531,13 +1589,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?"
+  "questionText": "Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?",
+  "pictorial": false
  },
  {
   "id": 60,
   "category": "allgemein",
   "label": "Frage 60",
-  "questionImage": "assets/images/q060.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Exekutive.",
@@ -1557,13 +1616,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "In Deutschland gehören der Bundestag und der Bundesrat zur ..."
+  "questionText": "In Deutschland gehören der Bundestag und der Bundesrat zur …",
+  "pictorial": false
  },
  {
   "id": 61,
   "category": "allgemein",
   "label": "Frage 61",
-  "questionImage": "assets/images/q061.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Der König / die Königin herrscht über das Volk.",
@@ -1583,13 +1643,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet „ Volkssouveränität\" ?"
+  "questionText": "Was bedeutet „Volkssouveränität“?",
+  "pictorial": false
  },
  {
   "id": 62,
   "category": "allgemein",
   "label": "Frage 62",
-  "questionImage": "assets/images/q062.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Kommunalwahl.",
@@ -1609,13 +1670,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das ."
+  "questionText": "Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das …",
+  "pictorial": false
  },
  {
   "id": 63,
   "category": "allgemein",
   "label": "Frage 63",
-  "questionImage": "assets/images/q063.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Polizei",
@@ -1635,13 +1697,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was gehört in Deutschland nicht zur Exekutive ?"
+  "questionText": "Was gehört in Deutschland nicht zur Exekutive?",
+  "pictorial": false
  },
  {
   "id": 64,
   "category": "allgemein",
   "label": "Frage 64",
-  "questionImage": "assets/images/q064.png",
+  "questionImage": null,
   "options": [
    {
     "text": "vier Besatzungszonen.",
@@ -1661,13 +1724,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Die Bundesrepublik Deutschland ist heute gegliedert in ..."
+  "questionText": "Die Bundesrepublik Deutschland ist heute gegliedert in …",
+  "pictorial": false
  },
  {
   "id": 65,
   "category": "allgemein",
   "label": "Frage 65",
-  "questionImage": "assets/images/q065.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Gesetze zu entwerfen.",
@@ -1687,7 +1751,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Es gehört nicht zu den Aufgaben des Deutschen Bundestages ."
+  "questionText": "Es gehört nicht zu den Aufgaben des Deutschen Bundestages …",
+  "pictorial": false
  },
  {
   "id": 66,
@@ -1713,13 +1778,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welche Städte haben die größten jüdischen Gemeinden in Deutschland?"
+  "questionText": "Welche Städte haben die größten jüdischen Gemeinden in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 67,
   "category": "allgemein",
   "label": "Frage 67",
-  "questionImage": "assets/images/q067.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Verteidigungspolitik",
@@ -1739,13 +1805,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?"
+  "questionText": "Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?",
+  "pictorial": false
  },
  {
   "id": 68,
   "category": "allgemein",
   "label": "Frage 68",
-  "questionImage": "assets/images/q068.png",
+  "questionImage": null,
   "options": [
    {
     "text": "weil es in Deutschland nur staatliche Schulen gibt",
@@ -1765,13 +1832,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Warum kontrolliert der Staat in Deutschland das Schulwesen ?"
+  "questionText": "Warum kontrolliert der Staat in Deutschland das Schulwesen?",
+  "pictorial": false
  },
  {
   "id": 69,
   "category": "allgemein",
   "label": "Frage 69",
-  "questionImage": "assets/images/q069.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Stadträte",
@@ -1791,7 +1859,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe ?"
+  "questionText": "Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe?",
+  "pictorial": false
  },
  {
   "id": 70,
@@ -1817,13 +1886,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben des deutschen Bundespräsidenten/ der deutschen Bundespräsidentin?"
+  "questionText": "Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben des deutschen Bundespräsidenten/ der deutschen Bundespräsidentin?",
+  "pictorial": true
  },
  {
   "id": 71,
   "category": "allgemein",
   "label": "Frage 71",
-  "questionImage": "assets/images/q071.png",
+  "questionImage": null,
   "options": [
    {
     "text": "in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden.",
@@ -1843,13 +1913,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wo hält sich der deutsche Bundeskanzler/ die deutsche Bundeskanzlerin am häufigsten auf? Am häufigsten ist er/sie ..."
+  "questionText": "Wo hält sich der deutsche Bundeskanzler/ die deutsche Bundeskanzlerin am häufigsten auf? Am häufigsten ist er/sie …",
+  "pictorial": false
  },
  {
   "id": 72,
   "category": "allgemein",
   "label": "Frage 72",
-  "questionImage": "assets/images/q072.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Gerhard Schröder",
@@ -1869,13 +1940,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie heißt derjeüige Bundeskanzler / diejeZige Bundeskanzlerin von Deutschland?"
+  "questionText": "Wie heißt derjenige Bundeskanzler / diejenige Bundeskanzlerin von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 73,
   "category": "allgemein",
   "label": "Frage 73",
-  "questionImage": "assets/images/q073.png",
+  "questionImage": null,
   "options": [
    {
     "text": "CDU/CSU und AfD.",
@@ -1895,13 +1967,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit ..."
+  "questionText": "Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit …",
+  "pictorial": false
  },
  {
   "id": 74,
   "category": "allgemein",
   "label": "Frage 74",
-  "questionImage": "assets/images/q074.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Bundesversammlung",
@@ -1921,13 +1994,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie heißt das Parlament für ganz Deutschland ?"
+  "questionText": "Wie heißt das Parlament für ganz Deutschland?",
+  "pictorial": false
  },
  {
   "id": 75,
   "category": "allgemein",
   "label": "Frage 75",
-  "questionImage": "assets/images/q075.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Frank-Walter Steinmeier",
@@ -1947,13 +2021,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wie heißt Deutschlands heutiges Staatsoberhaupt?"
+  "questionText": "Wie heißt Deutschlands heutiges Staatsoberhaupt?",
+  "pictorial": false
  },
  {
   "id": 76,
   "category": "allgemein",
   "label": "Frage 76",
-  "questionImage": "assets/images/q076.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Christliche Deutsche Union",
@@ -1973,13 +2048,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet die Abkürzung CDU in Deutschland?"
+  "questionText": "Was bedeutet die Abkürzung CDU in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 77,
   "category": "allgemein",
   "label": "Frage 77",
-  "questionImage": "assets/images/q077.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die deutsche Polizei",
@@ -1999,13 +2075,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist die Bundeswehr?"
+  "questionText": "Was ist die Bundeswehr?",
+  "pictorial": false
  },
  {
   "id": 78,
   "category": "allgemein",
   "label": "Frage 78",
-  "questionImage": "assets/images/q078.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sozialistische Partei Deutschlands",
@@ -2025,13 +2102,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was bedeutet die Abkürzung SPD?"
+  "questionText": "Was bedeutet die Abkürzung SPD?",
+  "pictorial": false
  },
  {
   "id": 79,
   "category": "allgemein",
   "label": "Frage 79",
-  "questionImage": "assets/images/q079.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Friedliche Demonstrative Partei",
@@ -2051,13 +2129,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet die Abkürzung FDP in Deutschland?"
+  "questionText": "Was bedeutet die Abkürzung FDP in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 80,
   "category": "allgemein",
   "label": "Frage 80",
-  "questionImage": "assets/images/q080.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Oberlandesgericht",
@@ -2077,13 +2156,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetes?"
+  "questionText": "Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?",
+  "pictorial": false
  },
  {
   "id": 81,
   "category": "allgemein",
   "label": "Frage 81",
-  "questionImage": "assets/images/q081.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundesrat",
@@ -2103,13 +2183,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland?"
+  "questionText": "Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 82,
   "category": "allgemein",
   "label": "Frage 82",
-  "questionImage": "assets/images/q082.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundestagspräsident / die Bundestagspräsidentin",
@@ -2129,13 +2210,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wer leitet das deutsche Bundeskabinett?"
+  "questionText": "Wer leitet das deutsche Bundeskabinett?",
+  "pictorial": false
  },
  {
   "id": 83,
   "category": "allgemein",
   "label": "Frage 83",
-  "questionImage": "assets/images/q083.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Volk",
@@ -2155,13 +2237,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wer wählt den deutschen Bundeskanzler / die deutsche Bundeskanzlerin?"
+  "questionText": "Wer wählt den deutschen Bundeskanzler / die deutsche Bundeskanzlerin?",
+  "pictorial": false
  },
  {
   "id": 84,
   "category": "allgemein",
   "label": "Frage 84",
-  "questionImage": "assets/images/q084.png",
+  "questionImage": null,
   "options": [
    {
     "text": "regiert das Land.",
@@ -2181,13 +2264,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welche Hauptaufgabe hat der deutsche Bundespräsident/ die deutsche Bundespräsidentin? Er/ Sie ."
+  "questionText": "Welche Hauptaufgabe hat der deutsche Bundespräsident/ die deutsche Bundespräsidentin? Er/ Sie …",
+  "pictorial": false
  },
  {
   "id": 85,
   "category": "allgemein",
   "label": "Frage 85",
-  "questionImage": "assets/images/q085.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Abgeordneten des Bundestages",
@@ -2207,13 +2291,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wer bildet den deutschen Bundesrat?"
+  "questionText": "Wer bildet den deutschen Bundesrat?",
+  "pictorial": false
  },
  {
   "id": 86,
   "category": "allgemein",
   "label": "Frage 86",
-  "questionImage": "assets/images/q086.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Bundesversammlung",
@@ -2233,13 +2318,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin?"
+  "questionText": "Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin?",
+  "pictorial": false
  },
  {
   "id": 87,
   "category": "allgemein",
   "label": "Frage 87",
-  "questionImage": "assets/images/q087.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundeskanzler / die Bundeskanzlerin",
@@ -2259,13 +2345,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?"
+  "questionText": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 88,
   "category": "allgemein",
   "label": "Frage 88",
-  "questionImage": "assets/images/q088.png",
+  "questionImage": null,
   "options": [
    {
     "text": "kontrolliert die Regierung.",
@@ -2285,13 +2372,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Die parlamentarische Opposition im Deutschen Bundestag"
+  "questionText": "Die parlamentarische Opposition im Deutschen Bundestag",
+  "pictorial": false
  },
  {
   "id": 89,
   "category": "allgemein",
   "label": "Frage 89",
-  "questionImage": "assets/images/q089.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Verband",
@@ -2311,13 +2399,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament ?"
+  "questionText": "Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?",
+  "pictorial": false
  },
  {
   "id": 90,
   "category": "allgemein",
   "label": "Frage 90",
-  "questionImage": "assets/images/q090.png",
+  "questionImage": null,
   "options": [
    {
     "text": "den Bundesrat.",
@@ -2337,13 +2426,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Die deutschen Bundesländer wirken an der Gesetgebung des Bundes mit durch ."
+  "questionText": "Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch …",
+  "pictorial": false
  },
  {
   "id": 91,
   "category": "allgemein",
   "label": "Frage 91",
-  "questionImage": "assets/images/q091.png",
+  "questionImage": null,
   "options": [
    {
     "text": "schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.",
@@ -2363,13 +2453,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird ."
+  "questionText": "In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …",
+  "pictorial": false
  },
  {
   "id": 92,
   "category": "allgemein",
   "label": "Frage 92",
-  "questionImage": "assets/images/q092.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Christlich Sichere Union",
@@ -2389,13 +2480,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet die Abkürzung CSU in Deutschland?"
+  "questionText": "Was bedeutet die Abkürzung CSU in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 93,
   "category": "allgemein",
   "label": "Frage 93",
-  "questionImage": "assets/images/q093.png",
+  "questionImage": null,
   "options": [
    {
     "text": "weniger Erststimmen kann sie haben.",
@@ -2415,13 +2507,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Je mehr „Zweitstimmen\" eine Partei bei einer Bundestagswahl bekommt, desto ..."
+  "questionText": "Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto …",
+  "pictorial": false
  },
  {
   "id": 94,
   "category": "allgemein",
   "label": "Frage 94",
-  "questionImage": "assets/images/q094.png",
+  "questionImage": null,
   "options": [
    {
     "text": "16",
@@ -2441,13 +2534,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?"
+  "questionText": "Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?",
+  "pictorial": false
  },
  {
   "id": 95,
   "category": "allgemein",
   "label": "Frage 95",
-  "questionImage": "assets/images/q095.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Wahlpflicht",
@@ -2467,7 +2561,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was gilt für die meisten Kinder in Deutschland ?"
+  "questionText": "Was gilt für die meisten Kinder in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 96,
@@ -2493,13 +2588,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie kann jemand, der den Holocaust leugnet, bestraft werden?"
+  "questionText": "Wie kann jemand, der den Holocaust leugnet, bestraft werden?",
+  "pictorial": false
  },
  {
   "id": 97,
   "category": "allgemein",
   "label": "Frage 97",
-  "questionImage": "assets/images/q097.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sozialversicherung",
@@ -2519,13 +2615,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist ?"
+  "questionText": "Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist?",
+  "pictorial": false
  },
  {
   "id": 98,
   "category": "allgemein",
   "label": "Frage 98",
-  "questionImage": "assets/images/q098.png",
+  "questionImage": null,
   "options": [
    {
     "text": "dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.",
@@ -2545,13 +2642,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln"
+  "questionText": "Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln",
+  "pictorial": false
  },
  {
   "id": 99,
   "category": "allgemein",
   "label": "Frage 99",
-  "questionImage": "assets/images/q099.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Arbeitgeber / Arbeitgeberinnen und Arbeitnehmer / Arbeitnehmerinnen",
@@ -2571,13 +2669,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wer bezahlt in Deutschland die Sozialversicherungen ?"
+  "questionText": "Wer bezahlt in Deutschland die Sozialversicherungen?",
+  "pictorial": false
  },
  {
   "id": 100,
   "category": "allgemein",
   "label": "Frage 100",
-  "questionImage": "assets/images/q100.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Lebensversicherung",
@@ -2597,13 +2696,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was gehört nicht zur gesetzlichen Sozialversicherung?"
+  "questionText": "Was gehört nicht zur gesetzlichen Sozialversicherung?",
+  "pictorial": false
  },
  {
   "id": 101,
   "category": "allgemein",
   "label": "Frage 101",
-  "questionImage": "assets/images/q101.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Jugendlichen.",
@@ -2623,13 +2723,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Gewerkschaften sind Interessenverbände der ..."
+  "questionText": "Gewerkschaften sind Interessenverbände der …",
+  "pictorial": false
  },
  {
   "id": 102,
   "category": "allgemein",
   "label": "Frage 102",
-  "questionImage": "assets/images/q102.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Bundesverdienstkreuz",
@@ -2649,13 +2750,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem wirtschaftlichem kulturellem geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem ..."
+  "questionText": "Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem wirtschaftlichem kulturellem geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem …",
+  "pictorial": false
  },
  {
   "id": 103,
   "category": "allgemein",
   "label": "Frage 103",
-  "questionImage": "assets/images/q103.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundestagsfraktionen von CDU und CSU",
@@ -2675,13 +2777,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was wird in Deutschland als „Ampelkoalition\" bezeichne? Die Zusammenarbeit ..."
+  "questionText": "Was wird in Deutschland als „Ampelkoalition“ bezeichnet? Die Zusammenarbeit …",
+  "pictorial": false
  },
  {
   "id": 104,
   "category": "allgemein",
   "label": "Frage 104",
-  "questionImage": "assets/images/q104.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Die Frau ist lange krank und arbeitsunfähig.",
@@ -2701,13 +2804,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung sein?"
+  "questionText": "Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung sein?",
+  "pictorial": false
  },
  {
   "id": 105,
   "category": "allgemein",
   "label": "Frage 105",
-  "questionImage": "assets/images/q105.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie helfen alten Menschen bei der Stimmabgabe in der Wahlkabine.",
@@ -2727,13 +2831,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland?"
+  "questionText": "Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 106,
   "category": "allgemein",
   "label": "Frage 106",
-  "questionImage": "assets/images/q106.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie helfen Kindern und alten Menschen beim Wählen.",
@@ -2753,13 +2858,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen?"
+  "questionText": "In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen?",
+  "pictorial": false
  },
  {
   "id": 107,
   "category": "allgemein",
   "label": "Frage 107",
-  "questionImage": "assets/images/q107.png",
+  "questionImage": null,
   "options": [
    {
     "text": "2 Jahre",
@@ -2779,13 +2885,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt ?"
+  "questionText": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+  "pictorial": false
  },
  {
   "id": 108,
   "category": "allgemein",
   "label": "Frage 108",
-  "questionImage": "assets/images/q108.png",
+  "questionImage": null,
   "options": [
    {
     "text": "in der Bundesrepublik Deutschland wohnt und wählen möchte.",
@@ -2805,13 +2912,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Bei einer Bundestagswahl in Deutschland darfjeder wählen, der ..."
+  "questionText": "Bei einer Bundestagswahl in Deutschland darf jeder wählen, der …",
+  "pictorial": false
  },
  {
   "id": 109,
   "category": "allgemein",
   "label": "Frage 109",
-  "questionImage": "assets/images/q109.png",
+  "questionImage": null,
   "options": [
    {
     "text": "alle drei Jahre",
@@ -2831,13 +2939,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie oft gibt es normalenveise Bundestagswahlen in Deutschland ?"
+  "questionText": "Wie oft gibt es normalerweise Bundestagswahlen in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 110,
   "category": "allgemein",
   "label": "Frage 110",
-  "questionImage": "assets/images/q110.png",
+  "questionImage": null,
   "options": [
    {
     "text": "2 Jahre",
@@ -2857,7 +2966,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt ?"
+  "questionText": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+  "pictorial": false
  },
  {
   "id": 111,
@@ -2883,13 +2993,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welche Handlung mit Bezug auf den Staat Israel ist in Deutschland verboten?"
+  "questionText": "Welche Handlung mit Bezug auf den Staat Israel ist in Deutschland verboten?",
+  "pictorial": false
  },
  {
   "id": 112,
   "category": "allgemein",
   "label": "Frage 112",
-  "questionImage": "assets/images/q112.png",
+  "questionImage": null,
   "options": [
    {
     "text": "speziell.",
@@ -2909,13 +3020,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Die Wahlen in Deutschland sind ."
+  "questionText": "Die Wahlen in Deutschland sind …",
+  "pictorial": false
  },
  {
   "id": 113,
   "category": "allgemein",
   "label": "Frage 113",
-  "questionImage": "assets/images/q113.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die meisten Stimmen bekommt.",
@@ -2935,13 +3047,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wahlen in Deutschland gewinnt die Partei, die ."
+  "questionText": "Wahlen in Deutschland gewinnt die Partei, die …",
+  "pictorial": false
  },
  {
   "id": 114,
   "category": "allgemein",
   "label": "Frage 114",
-  "questionImage": "assets/images/q114.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Pflicht.",
@@ -2961,13 +3074,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "An demokratischen Wahlen in Deutschland teilzunehmen ist ..."
+  "questionText": "An demokratischen Wahlen in Deutschland teilzunehmen ist …",
+  "pictorial": false
  },
  {
   "id": 115,
   "category": "allgemein",
   "label": "Frage 115",
-  "questionImage": "assets/images/q115.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Man kann gewählt werden.",
@@ -2987,13 +3101,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was bedeutet „ aktives Wahlrecht\" in Deutschland?"
+  "questionText": "Was bedeutet „aktives Wahlrecht“ in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 116,
   "category": "allgemein",
   "label": "Frage 116",
-  "questionImage": "assets/images/q116.png",
+  "questionImage": null,
   "options": [
    {
     "text": "aktive Wahlkampagne.",
@@ -3013,13 +3128,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen , heißt das ."
+  "questionText": "Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das …",
+  "pictorial": false
  },
  {
   "id": 117,
   "category": "allgemein",
   "label": "Frage 117",
-  "questionImage": "assets/images/q117.png",
+  "questionImage": null,
   "options": [
    {
     "text": "3%",
@@ -3039,7 +3155,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?"
+  "questionText": "Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?",
+  "pictorial": false
  },
  {
   "id": 118,
@@ -3065,13 +3182,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?"
+  "questionText": "Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?",
+  "pictorial": false
  },
  {
   "id": 119,
   "category": "allgemein",
   "label": "Frage 119",
-  "questionImage": "assets/images/q119.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Alle verurteilten Straftäter / Straftäterinnen dürfen nicht wählen.",
@@ -3091,13 +3209,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wahlen in Deutschland sind frei. Was bedeutet das?"
+  "questionText": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+  "pictorial": false
  },
  {
   "id": 120,
   "category": "allgemein",
   "label": "Frage 120",
-  "questionImage": "assets/images/q120.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Zensuswahlrecht.",
@@ -3117,13 +3236,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Das Wahlsystem in Deutschland ist ein ..."
+  "questionText": "Das Wahlsystem in Deutschland ist ein …",
+  "pictorial": false
  },
  {
   "id": 121,
   "category": "allgemein",
   "label": "Frage 121",
-  "questionImage": "assets/images/q121.png",
+  "questionImage": null,
   "options": [
    {
     "text": "5%-Hürde.",
@@ -3143,13 +3263,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt ."
+  "questionText": "Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt …",
+  "pictorial": false
  },
  {
   "id": 122,
   "category": "allgemein",
   "label": "Frage 122",
-  "questionImage": "assets/images/q122.png",
+  "questionImage": null,
   "options": [
    {
     "text": "frei, gleich, geheim.",
@@ -3169,13 +3290,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welchem Grundsat unterliegen Wahlen in Deutschland ? Wahlen in Deutschland sind ."
+  "questionText": "Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …",
+  "pictorial": false
  },
  {
   "id": 123,
   "category": "allgemein",
   "label": "Frage 123",
-  "questionImage": "assets/images/q123.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Abstimmungsregelung im Bundestag für kleine Parteien",
@@ -3195,13 +3317,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was ist in Deutschland die „ 5%-Hürde\"?"
+  "questionText": "Was ist in Deutschland die „5%-Hürde“?",
+  "pictorial": false
  },
  {
   "id": 124,
   "category": "allgemein",
   "label": "Frage 124",
-  "questionImage": "assets/images/q124.png",
+  "questionImage": null,
   "options": [
    {
     "text": "des Bundeskanzlers / der Bundeskanzlerin.",
@@ -3221,13 +3344,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Bundestagswahl in Deutschland ist die Wahl ..."
+  "questionText": "Die Bundestagswahl in Deutschland ist die Wahl …",
+  "pictorial": false
  },
  {
   "id": 125,
   "category": "allgemein",
   "label": "Frage 125",
-  "questionImage": "assets/images/q125.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Bürger und Bürgerinnen zu zwingen, ihre Stimme abzugeben.",
@@ -3247,13 +3371,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "In einer Demokratie ist eine Funktion von regelmäßigen Wahlen"
+  "questionText": "In einer Demokratie ist eine Funktion von regelmäßigen Wahlen",
+  "pictorial": false
  },
  {
   "id": 126,
   "category": "allgemein",
   "label": "Frage 126",
-  "questionImage": "assets/images/q126.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Wahlbenachrichtigung von der Gemeinde",
@@ -3273,13 +3398,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl?"
+  "questionText": "Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl?",
+  "pictorial": false
  },
  {
   "id": 127,
   "category": "allgemein",
   "label": "Frage 127",
-  "questionImage": "assets/images/q127.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben.",
@@ -3299,13 +3425,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Warum gibt es die 5 % -Hürde im Wahlgeset der Bundesrepublik Deutschland? Es gibt sie, weil ..."
+  "questionText": "Warum gibt es die 5 % -Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …",
+  "pictorial": false
  },
  {
   "id": 128,
   "category": "allgemein",
   "label": "Frage 128",
-  "questionImage": "assets/images/q128.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Abgeordnete.",
@@ -3325,13 +3452,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man ..."
+  "questionText": "Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man …",
+  "pictorial": false
  },
  {
   "id": 129,
   "category": "allgemein",
   "label": "Frage 129",
-  "questionImage": "assets/images/q129.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Bundeskanzler / die Bundeskanzlerin.",
@@ -3351,7 +3479,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Vom Volk gewählt wird in Deutschland ."
+  "questionText": "Vom Volk gewählt wird in Deutschland …",
+  "pictorial": false
  },
  {
   "id": 130,
@@ -3377,13 +3506,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welcher Stimmzettel wäre bei einer Bundestagswahl gültig 2 1 3 Stimmzettel Sie haben 2 Stimmen 2 4 Stimmzettel Sie haben 2 Stimmen hier 1 Stimme Wohnr«wboeorøneteo ers&tirnm• C. hier 1 Stinme Z.gotim x hier 1 Stimme hier 1 Stimme Cond•yt$te Stimmzettol Sie haben 2 Stimmen Stimmzettel Sie haben 2 Stimmen hier 1 Stimme x .x Stimme Etc. — 1 Stimme hier 1 Stimme 2 3 2 3"
+  "questionText": "Welcher Stimmzettel wäre bei einer Bundestagswahl gültig 2 1 3 Stimmzettel Sie haben 2 Stimmen 2 4 Stimmzettel Sie haben 2 Stimmen hier 1 Stimme Wohnr«wboeorøneteo ers&tirnm• C. hier 1 Stinme Z.gotim x hier 1 Stimme hier 1 Stimme Cond•yt$te Stimmzettol Sie haben 2 Stimmen Stimmzettel Sie haben 2 Stimmen hier 1 Stimme x .x Stimme Etc. — 1 Stimme hier 1 Stimme 2 3 2 3",
+  "pictorial": true
  },
  {
   "id": 131,
   "category": "allgemein",
   "label": "Frage 131",
-  "questionImage": "assets/images/q131.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Leiter / die Leiterin einer Schule.",
@@ -3403,13 +3533,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In Deutschland ist ein Bürgermeister / eine Bürgermeisterin ..."
+  "questionText": "In Deutschland ist ein Bürgermeister / eine Bürgermeisterin …",
+  "pictorial": false
  },
  {
   "id": 132,
   "category": "allgemein",
   "label": "Frage 132",
-  "questionImage": "assets/images/q132.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie arbeiten als Soldaten / Soldatinnen.",
@@ -3429,13 +3560,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?"
+  "questionText": "Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?",
+  "pictorial": false
  },
  {
   "id": 133,
   "category": "allgemein",
   "label": "Frage 133",
-  "questionImage": "assets/images/q133.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Der Ehemann wählt für seine Frau mit.",
@@ -3455,13 +3587,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?"
+  "questionText": "Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?",
+  "pictorial": false
  },
  {
   "id": 134,
   "category": "allgemein",
   "label": "Frage 134",
-  "questionImage": "assets/images/q134.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.",
@@ -3481,13 +3614,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren Was können Sie machen, um die Buslinie zu erhalten ?"
+  "questionText": "Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren Was können Sie machen, um die Buslinie zu erhalten?",
+  "pictorial": false
  },
  {
   "id": 135,
   "category": "allgemein",
   "label": "Frage 135",
-  "questionImage": "assets/images/q135.png",
+  "questionImage": null,
   "options": [
    {
     "text": "große Unternehmen",
@@ -3507,13 +3641,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wen vertreten die Gewerkschaften in Deutschland ?"
+  "questionText": "Wen vertreten die Gewerkschaften in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 136,
   "category": "allgemein",
   "label": "Frage 136",
-  "questionImage": "assets/images/q136.png",
+  "questionImage": null,
   "options": [
    {
     "text": "falscher Nebenkostenabrechnung.",
@@ -3533,13 +3668,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Sie gehen in Deutschland zum Arbeitsgericht bei ..."
+  "questionText": "Sie gehen in Deutschland zum Arbeitsgericht bei …",
+  "pictorial": false
  },
  {
   "id": 137,
   "category": "allgemein",
   "label": "Frage 137",
-  "questionImage": "assets/images/q137.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Familiengericht",
@@ -3559,13 +3695,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?"
+  "questionText": "Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?",
+  "pictorial": false
  },
  {
   "id": 138,
   "category": "allgemein",
   "label": "Frage 138",
-  "questionImage": "assets/images/q138.png",
+  "questionImage": null,
   "options": [
    {
     "text": "weiter arbeiten und freundlich zum Chef / zur Chefin sein",
@@ -3585,13 +3722,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was kann ich in Deutschland machen, wenn mir mein Arbeitgeber / meine Arbeitgeberin zu Unrecht gekündigt hat?"
+  "questionText": "Was kann ich in Deutschland machen, wenn mir mein Arbeitgeber / meine Arbeitgeberin zu Unrecht gekündigt hat?",
+  "pictorial": false
  },
  {
   "id": 139,
   "category": "allgemein",
   "label": "Frage 139",
-  "questionImage": "assets/images/q139.png",
+  "questionImage": null,
   "options": [
    {
     "text": "zu einer anderen Religion übertritt.",
@@ -3611,13 +3749,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann kommt es in Deutschland zu einem Prozess vor Gericht ? Wennjemand ."
+  "questionText": "Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …",
+  "pictorial": false
  },
  {
   "id": 140,
   "category": "allgemein",
   "label": "Frage 140",
-  "questionImage": "assets/images/q140.png",
+  "questionImage": null,
   "options": [
    {
     "text": "entscheidet mit Richtern / Richterinnen über Schuld und Strafe.",
@@ -3637,13 +3776,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was macht ein Schöffe / eine Schöffin in Deutschland? Er / Sie..."
+  "questionText": "Was macht ein Schöffe / eine Schöffin in Deutschland? Er / Sie …",
+  "pictorial": false
  },
  {
   "id": 141,
   "category": "allgemein",
   "label": "Frage 141",
-  "questionImage": "assets/images/q141.png",
+  "questionImage": null,
   "options": [
    {
     "text": "ein Rechtsanwalt / eine Rechtsanwältin",
@@ -3663,13 +3803,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?"
+  "questionText": "Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?",
+  "pictorial": false
  },
  {
   "id": 142,
   "category": "allgemein",
   "label": "Frage 142",
-  "questionImage": "assets/images/q142.png",
+  "questionImage": null,
   "options": [
    {
     "text": "vertritt Bürger und Bürgerinnen vor einem Gericht.",
@@ -3689,13 +3830,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ist die Hauptaufgabe eines Richters / einer Richterin in Deutschland? Ein Richter / eine Richterin ."
+  "questionText": "Was ist die Hauptaufgabe eines Richters / einer Richterin in Deutschland? Ein Richter / eine Richterin …",
+  "pictorial": false
  },
  {
   "id": 143,
   "category": "allgemein",
   "label": "Frage 143",
-  "questionImage": "assets/images/q143.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Judikative.",
@@ -3715,13 +3857,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Ein Richter / eine Richterin in Deutschland gehört zur ..."
+  "questionText": "Ein Richter / eine Richterin in Deutschland gehört zur …",
+  "pictorial": false
  },
  {
   "id": 144,
   "category": "allgemein",
   "label": "Frage 144",
-  "questionImage": "assets/images/q144.png",
+  "questionImage": null,
   "options": [
    {
     "text": "vollziehenden Gewalt.",
@@ -3741,13 +3884,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ein Richter / eine Richterin gehört in Deutschland zur ..."
+  "questionText": "Ein Richter / eine Richterin gehört in Deutschland zur …",
+  "pictorial": false
  },
  {
   "id": 145,
   "category": "allgemein",
   "label": "Frage 145",
-  "questionImage": "assets/images/q145.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Judikative",
@@ -3767,13 +3911,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet ein Richter / eine Richterin? Für die ."
+  "questionText": "In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet ein Richter / eine Richterin? Für die …",
+  "pictorial": false
  },
  {
   "id": 146,
   "category": "allgemein",
   "label": "Frage 146",
-  "questionImage": "assets/images/q146.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Programm",
@@ -3793,13 +3938,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie nennt man in Deutschland ein Verfahren vor einem Gericht ?"
+  "questionText": "Wie nennt man in Deutschland ein Verfahren vor einem Gericht?",
+  "pictorial": false
  },
  {
   "id": 147,
   "category": "allgemein",
   "label": "Frage 147",
-  "questionImage": "assets/images/q147.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Deutschland regieren",
@@ -3819,13 +3965,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ist die Arbeit eines Richters / einer Richterin in Deutschland?"
+  "questionText": "Was ist die Arbeit eines Richters / einer Richterin in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 148,
   "category": "allgemein",
   "label": "Frage 148",
-  "questionImage": "assets/images/q148.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Land zu verteidigen",
@@ -3845,7 +3992,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was ist eine Aufgabe der Polizei in Deutschland ?"
+  "questionText": "Was ist eine Aufgabe der Polizei in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 149,
@@ -3871,13 +4019,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was ist ein Beispiel für antisemitisches Verhalten?"
+  "questionText": "Was ist ein Beispiel für antisemitisches Verhalten?",
+  "pictorial": false
  },
  {
   "id": 150,
   "category": "allgemein",
   "label": "Frage 150",
-  "questionImage": "assets/images/q150.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Stellvertreter / die Stellvertreterin des Stadtoberhaupts.",
@@ -3897,13 +4046,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ein Gerichtsschöffe / eine Gerichtsschöffin in Deutschland ist ..."
+  "questionText": "Ein Gerichtsschöffe / eine Gerichtsschöffin in Deutschland ist …",
+  "pictorial": false
  },
  {
   "id": 151,
   "category": "allgemein",
   "label": "Frage 151",
-  "questionImage": "assets/images/q151.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Großbritannien",
@@ -3923,13 +4073,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer baute die Mauer in Berlin?"
+  "questionText": "Wer baute die Mauer in Berlin?",
+  "pictorial": false
  },
  {
   "id": 152,
   "category": "allgemein",
   "label": "Frage 152",
-  "questionImage": "assets/images/q152.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1918 bis 1923",
@@ -3949,13 +4100,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?"
+  "questionText": "Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?",
+  "pictorial": false
  },
  {
   "id": 153,
   "category": "allgemein",
   "label": "Frage 153",
-  "questionImage": "assets/images/q153.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Tod Adolf Hitlers",
@@ -3975,13 +4127,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was war am 8. Mai 1945?"
+  "questionText": "Was war am 8. Mai 1945?",
+  "pictorial": false
  },
  {
   "id": 154,
   "category": "allgemein",
   "label": "Frage 154",
-  "questionImage": "assets/images/q154.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1933",
@@ -4001,13 +4154,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann war der Zweite Weltkrieg zu Ende ?"
+  "questionText": "Wann war der Zweite Weltkrieg zu Ende?",
+  "pictorial": false
  },
  {
   "id": 155,
   "category": "allgemein",
   "label": "Frage 155",
-  "questionImage": "assets/images/q155.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1888 bis 1918",
@@ -4027,13 +4181,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wann waren die Nationalsozialisten in Deutschland an der Macht ?"
+  "questionText": "Wann waren die Nationalsozialisten in Deutschland an der Macht?",
+  "pictorial": false
  },
  {
   "id": 156,
   "category": "allgemein",
   "label": "Frage 156",
-  "questionImage": "assets/images/q156.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1923",
@@ -4053,13 +4208,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In welchem Jahr wurde Hitler Reichskanzler ?"
+  "questionText": "In welchem Jahr wurde Hitler Reichskanzler?",
+  "pictorial": false
  },
  {
   "id": 157,
   "category": "allgemein",
   "label": "Frage 157",
-  "questionImage": "assets/images/q157.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Diktatur.",
@@ -4079,13 +4235,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland ."
+  "questionText": "Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland …",
+  "pictorial": false
  },
  {
   "id": 158,
   "category": "allgemein",
   "label": "Frage 158",
-  "questionImage": "assets/images/q158.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Diktatur.",
@@ -4105,13 +4262,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Das „Dritte Reich\" war eine ."
+  "questionText": "Das „Dritte Reich“ war eine …",
+  "pictorial": false
  },
  {
   "id": 159,
   "category": "allgemein",
   "label": "Frage 159",
-  "questionImage": "assets/images/q159.png",
+  "questionImage": null,
   "options": [
    {
     "text": "freie Wahlen",
@@ -4131,13 +4289,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus ?"
+  "questionText": "Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus?",
+  "pictorial": false
  },
  {
   "id": 160,
   "category": "allgemein",
   "label": "Frage 160",
-  "questionImage": "assets/images/q160.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Erste Weltkrieg",
@@ -4157,13 +4316,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welcher Krieg dauerte von 1939 bis 1945?"
+  "questionText": "Welcher Krieg dauerte von 1939 bis 1945?",
+  "pictorial": false
  },
  {
   "id": 161,
   "category": "allgemein",
   "label": "Frage 161",
-  "questionImage": "assets/images/q161.png",
+  "questionImage": null,
   "options": [
    {
     "text": "des staatlichen Rassismus",
@@ -4183,13 +4343,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was kennzeichnete den NS-Staat? Eine Politik ."
+  "questionText": "Was kennzeichnete den NS-Staat? Eine Politik …",
+  "pictorial": false
  },
  {
   "id": 162,
   "category": "allgemein",
   "label": "Frage 162",
-  "questionImage": "assets/images/q162.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Goldmedaille bei den Olympischen Spielen 1936.",
@@ -4209,13 +4370,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Claus Schenk Graf von Stauffenberg wurde bekannt durch ."
+  "questionText": "Claus Schenk Graf von Stauffenberg wurde bekannt durch …",
+  "pictorial": false
  },
  {
   "id": 163,
   "category": "allgemein",
   "label": "Frage 163",
-  "questionImage": "assets/images/q163.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1925",
@@ -4235,13 +4397,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?"
+  "questionText": "In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 164,
   "category": "allgemein",
   "label": "Frage 164",
-  "questionImage": "assets/images/q164.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Mit dem Angriff auf Polen beginnt der Zweite Weltkrieg.",
@@ -4261,13 +4424,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was passierte am 9. November 1938 in Deutschland?"
+  "questionText": "Was passierte am 9. November 1938 in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 165,
   "category": "allgemein",
   "label": "Frage 165",
-  "questionImage": "assets/images/q165.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Konrad Adenauer",
@@ -4287,13 +4451,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?"
+  "questionText": "Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 166,
   "category": "allgemein",
   "label": "Frage 166",
-  "questionImage": "assets/images/q166.png",
+  "questionImage": null,
   "options": [
    {
     "text": "beim Arbeiteraufstand 1953 in der DDR",
@@ -4313,13 +4478,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk'?"
+  "questionText": "Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk“?",
+  "pictorial": false
  },
  {
   "id": 167,
   "category": "allgemein",
   "label": "Frage 167",
-  "questionImage": "assets/images/q167.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sowjetunion, Großbritannien, Polen, Schweden",
@@ -4339,13 +4505,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatungsmächte\" bezeichnet?"
+  "questionText": "Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte“ bezeichnet?",
+  "pictorial": false
  },
  {
   "id": 168,
   "category": "allgemein",
   "label": "Frage 168",
-  "questionImage": "assets/images/q168.png",
+  "questionImage": null,
   "options": [
    {
     "text": "USA",
@@ -4365,13 +4532,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches Land war keine „Alliierte Besatungsmacht\" in Deutschland?"
+  "questionText": "Welches Land war keine „Alliierte Besatzungsmacht“ in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 169,
   "category": "allgemein",
   "label": "Frage 169",
-  "questionImage": "assets/images/q169.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1939",
@@ -4391,13 +4559,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wann wurde die Bundesrepublik Deutschland gegründet?"
+  "questionText": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+  "pictorial": false
  },
  {
   "id": 170,
   "category": "allgemein",
   "label": "Frage 170",
-  "questionImage": "assets/images/q170.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Verbot von Parteien",
@@ -4417,13 +4586,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was gab es während der Zeit des Nationalsozialismus in Deutschland?"
+  "questionText": "Was gab es während der Zeit des Nationalsozialismus in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 171,
   "category": "allgemein",
   "label": "Frage 171",
-  "questionImage": "assets/images/q171.png",
+  "questionImage": null,
   "options": [
    {
     "text": "steuert sich allein nach Angebot und Nachfrage.",
@@ -4443,13 +4613,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Soziale Markmärtschaft bedeutet, die Wirtschaft ."
+  "questionText": "Soziale Marktwirtschaft bedeutet, die Wirtschaft …",
+  "pictorial": false
  },
  {
   "id": 172,
   "category": "allgemein",
   "label": "Frage 172",
-  "questionImage": "assets/images/q172.png",
+  "questionImage": null,
   "options": [
    {
     "text": "amerikanischen Besatzungszone",
@@ -4469,13 +4640,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In welcher Besatungszone wurde die DDR gegründet? In der ..."
+  "questionText": "In welcher Besatzungszone wurde die DDR gegründet? In der …",
+  "pictorial": false
  },
  {
   "id": 173,
   "category": "allgemein",
   "label": "Frage 173",
-  "questionImage": "assets/images/q173.png",
+  "questionImage": null,
   "options": [
    {
     "text": "des Nordatlantikpakts (NATO).",
@@ -4495,13 +4667,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Bundesrepublik Deutschland ist ein Gründungsmitglied"
+  "questionText": "Die Bundesrepublik Deutschland ist ein Gründungsmitglied",
+  "pictorial": false
  },
  {
   "id": 174,
   "category": "allgemein",
   "label": "Frage 174",
-  "questionImage": "assets/images/q174.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1947",
@@ -4521,13 +4694,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann wurde die DDR gegründet?"
+  "questionText": "Wann wurde die DDR gegründet?",
+  "pictorial": false
  },
  {
   "id": 175,
   "category": "allgemein",
   "label": "Frage 175",
-  "questionImage": "assets/images/q175.png",
+  "questionImage": null,
   "options": [
    {
     "text": "3",
@@ -4547,7 +4721,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie viele Besatungszonen gab es in Deutschland nach dem Zweiten Weltkrieg ?"
+  "questionText": "Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?",
+  "pictorial": false
  },
  {
   "id": 176,
@@ -4573,13 +4748,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie waren die Besatungszonen Deutschlands nach 1945 verteilt?"
+  "questionText": "Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?",
+  "pictorial": true
  },
  {
   "id": 177,
   "category": "allgemein",
   "label": "Frage 177",
-  "questionImage": "assets/images/q177.png",
+  "questionImage": null,
   "options": [
    {
     "text": "München",
@@ -4599,13 +4775,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?"
+  "questionText": "Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?",
+  "pictorial": false
  },
  {
   "id": 178,
   "category": "allgemein",
   "label": "Frage 178",
-  "questionImage": "assets/images/q178.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger.",
@@ -4625,13 +4802,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Vom Juni 1948 bis zum Mai 1949 wurden die Bürger und Bürgerinnen von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich ?"
+  "questionText": "Vom Juni 1948 bis zum Mai 1949 wurden die Bürger und Bürgerinnen von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?",
+  "pictorial": false
  },
  {
   "id": 179,
   "category": "allgemein",
   "label": "Frage 179",
-  "questionImage": "assets/images/q179.png",
+  "questionImage": null,
   "options": [
    {
     "text": "mit dem Tod Adolf Hitlers",
@@ -4651,13 +4829,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie endete der Zweite Weltkrieg in Europa offiziell ?"
+  "questionText": "Wie endete der Zweite Weltkrieg in Europa offiziell?",
+  "pictorial": false
  },
  {
   "id": 180,
   "category": "allgemein",
   "label": "Frage 180",
-  "questionImage": "assets/images/q180.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ludwig Erhard.",
@@ -4677,7 +4856,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Der erste Bundeskanzler der Bundesrepublik Deutschland war ..."
+  "questionText": "Der erste Bundeskanzler der Bundesrepublik Deutschland war …",
+  "pictorial": false
  },
  {
   "id": 181,
@@ -4703,7 +4883,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken?"
+  "questionText": "Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken?",
+  "pictorial": true
  },
  {
   "id": 182,
@@ -4729,13 +4910,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie heißt das jüdische Gebetshaus?"
+  "questionText": "Wie heißt das jüdische Gebetshaus?",
+  "pictorial": false
  },
  {
   "id": 183,
   "category": "allgemein",
   "label": "Frage 183",
-  "questionImage": "assets/images/q183.png",
+  "questionImage": null,
   "options": [
    {
     "text": "40er Jahre",
@@ -4755,7 +4937,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann war in der Bundesrepublik Deutschland das Wirtschaftswunder\" ?"
+  "questionText": "Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder“?",
+  "pictorial": false
  },
  {
   "id": 184,
@@ -4781,13 +4964,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?"
+  "questionText": "Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?",
+  "pictorial": false
  },
  {
   "id": 185,
   "category": "allgemein",
   "label": "Frage 185",
-  "questionImage": "assets/images/q185.png",
+  "questionImage": null,
   "options": [
    {
     "text": "des Warschauer Pakts gegen den Westen",
@@ -4807,13 +4991,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wofür stand der Ausdruck „ Eiserner Vorhang \" ? Für die Abschottung"
+  "questionText": "Wofür stand der Ausdruck „Eiserner Vorhang“? Für die Abschottung",
+  "pictorial": false
  },
  {
   "id": 186,
   "category": "allgemein",
   "label": "Frage 186",
-  "questionImage": "assets/images/q186.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1. Mai",
@@ -4833,7 +5018,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?"
+  "questionText": "Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?",
+  "pictorial": false
  },
  {
   "id": 187,
@@ -4859,13 +5045,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welcher deutsche Staat hatte eine schwarz -rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?"
+  "questionText": "Welcher deutsche Staat hatte eine schwarz -rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?",
+  "pictorial": true
  },
  {
   "id": 188,
   "category": "allgemein",
   "label": "Frage 188",
-  "questionImage": "assets/images/q188.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1953",
@@ -4885,13 +5072,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In welchem Jahr wurde die Mauer in Berlin gebaut ?"
+  "questionText": "In welchem Jahr wurde die Mauer in Berlin gebaut?",
+  "pictorial": false
  },
  {
   "id": 189,
   "category": "allgemein",
   "label": "Frage 189",
-  "questionImage": "assets/images/q189.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1919",
@@ -4911,13 +5099,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wann baute die DDR die Mauer in Berlin ?"
+  "questionText": "Wann baute die DDR die Mauer in Berlin?",
+  "pictorial": false
  },
  {
   "id": 190,
   "category": "allgemein",
   "label": "Frage 190",
-  "questionImage": "assets/images/q190.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Dritter Deutscher Rundfunk",
@@ -4937,13 +5126,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet die Abkürzung DDR?"
+  "questionText": "Was bedeutet die Abkürzung DDR?",
+  "pictorial": false
  },
  {
   "id": 191,
   "category": "allgemein",
   "label": "Frage 191",
-  "questionImage": "assets/images/q191.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1987",
@@ -4963,13 +5153,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wann wurde die Mauer in Berlin für alle geöffnet ?"
+  "questionText": "Wann wurde die Mauer in Berlin für alle geöffnet?",
+  "pictorial": false
  },
  {
   "id": 192,
   "category": "allgemein",
   "label": "Frage 192",
-  "questionImage": "assets/images/q192.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Brandenburg",
@@ -4989,13 +5180,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?"
+  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+  "pictorial": false
  },
  {
   "id": 193,
   "category": "allgemein",
   "label": "Frage 193",
-  "questionImage": "assets/images/q193.png",
+  "questionImage": null,
   "options": [
    {
     "text": "ohne Bürgermeister.",
@@ -5015,13 +5207,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Von 1961 bis 1989 war Berlin ..."
+  "questionText": "Von 1961 bis 1989 war Berlin …",
+  "pictorial": false
  },
  {
   "id": 194,
   "category": "allgemein",
   "label": "Frage 194",
-  "questionImage": "assets/images/q194.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Einheit.",
@@ -5041,13 +5234,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Am 3. Oktober feiert man in Deutschland den Tag der Deutschen ."
+  "questionText": "Am 3. Oktober feiert man in Deutschland den Tag der Deutschen …",
+  "pictorial": false
  },
  {
   "id": 195,
   "category": "allgemein",
   "label": "Frage 195",
-  "questionImage": "assets/images/q195.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Hessen",
@@ -5067,13 +5261,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?"
+  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+  "pictorial": false
  },
  {
   "id": 196,
   "category": "allgemein",
   "label": "Frage 196",
-  "questionImage": "assets/images/q196.png",
+  "questionImage": null,
   "options": [
    {
     "text": "von einer Diktatur zur Demokratie.",
@@ -5093,13 +5288,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende\"? In dieser Zeit veränderte sich die DDR politisch ."
+  "questionText": "Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende“? In dieser Zeit veränderte sich die DDR politisch …",
+  "pictorial": false
  },
  {
   "id": 197,
   "category": "allgemein",
   "label": "Frage 197",
-  "questionImage": "assets/images/q197.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Thüringen",
@@ -5119,13 +5315,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?"
+  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+  "pictorial": false
  },
  {
   "id": 198,
   "category": "allgemein",
   "label": "Frage 198",
-  "questionImage": "assets/images/q198.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Bayern",
@@ -5145,13 +5342,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?"
+  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+  "pictorial": false
  },
  {
   "id": 199,
   "category": "allgemein",
   "label": "Frage 199",
-  "questionImage": "assets/images/q199.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Parlament.",
@@ -5171,13 +5369,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Mit der Abkürzung „ Stasi\" meinte man in der DDR"
+  "questionText": "Mit der Abkürzung „Stasi“ meinte man in der DDR",
+  "pictorial": false
  },
  {
   "id": 200,
   "category": "allgemein",
   "label": "Frage 200",
-  "questionImage": "assets/images/q200.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Hessen",
@@ -5197,13 +5396,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?"
+  "questionText": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+  "pictorial": false
  },
  {
   "id": 201,
   "category": "allgemein",
   "label": "Frage 201",
-  "questionImage": "assets/images/q201.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Niedersachsen, Nordrhein-Westfalen, Hessen, Schleswig-Holstein, Brandenburg",
@@ -5223,13 +5423,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten ?"
+  "questionText": "Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten?",
+  "pictorial": false
  },
  {
   "id": 202,
   "category": "allgemein",
   "label": "Frage 202",
-  "questionImage": "assets/images/q202.png",
+  "questionImage": null,
   "options": [
    {
     "text": "zu den Westmächten",
@@ -5249,13 +5450,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Zu wem gehörte die DDR im „ Kalten Krieg\" ?"
+  "questionText": "Zu wem gehörte die DDR im „Kalten Krieg“?",
+  "pictorial": false
  },
  {
   "id": 203,
   "category": "allgemein",
   "label": "Frage 203",
-  "questionImage": "assets/images/q203.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Marktwirtschaft",
@@ -5275,13 +5477,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie hieß das Wirtschaftssystem der DDR ?"
+  "questionText": "Wie hieß das Wirtschaftssystem der DDR?",
+  "pictorial": false
  },
  {
   "id": 204,
   "category": "allgemein",
   "label": "Frage 204",
-  "questionImage": "assets/images/q204.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Die Bundesrepublik hat die DDR besetzt.",
@@ -5301,13 +5504,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?"
+  "questionText": "Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?",
+  "pictorial": false
  },
  {
   "id": 205,
   "category": "allgemein",
   "label": "Frage 205",
-  "questionImage": "assets/images/q205.png",
+  "questionImage": null,
   "options": [
    {
     "text": "zur Europäischen Union.",
@@ -5327,7 +5531,8 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch ."
+  "questionText": "Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch …",
+  "pictorial": false
  },
  {
   "id": 206,
@@ -5353,13 +5558,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?"
+  "questionText": "Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 207,
   "category": "allgemein",
   "label": "Frage 207",
-  "questionImage": "assets/images/q207.png",
+  "questionImage": null,
   "options": [
    {
     "text": "in der NATO",
@@ -5379,13 +5585,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In welchem Militärbündnis war die DDR Mitglied ?"
+  "questionText": "In welchem Militärbündnis war die DDR Mitglied?",
+  "pictorial": false
  },
  {
   "id": 208,
   "category": "allgemein",
   "label": "Frage 208",
-  "questionImage": "assets/images/q208.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Geheimdienst im \"Dritten Reich\"",
@@ -5405,7 +5612,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was war die „ Stasi\" ?"
+  "questionText": "Was war die „Stasi“?",
+  "pictorial": false
  },
  {
   "id": 209,
@@ -5431,13 +5639,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches war das Wappen der Deutschen Demokratischen Republik?"
+  "questionText": "Welches war das Wappen der Deutschen Demokratischen Republik?",
+  "pictorial": true
  },
  {
   "id": 210,
   "category": "allgemein",
   "label": "Frage 210",
-  "questionImage": "assets/images/q210.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der feierliche Beitritt zum Warschauer Pakt",
@@ -5457,13 +5666,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ereignete sich am 17. Juni 1953 in der DDR?"
+  "questionText": "Was ereignete sich am 17. Juni 1953 in der DDR?",
+  "pictorial": false
  },
  {
   "id": 211,
   "category": "allgemein",
   "label": "Frage 211",
-  "questionImage": "assets/images/q211.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Helmut Kohl",
@@ -5483,13 +5693,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welcher Politiker steht für die „ Ostverträge\" ?"
+  "questionText": "Welcher Politiker steht für die „Ostverträge“?",
+  "pictorial": false
  },
  {
   "id": 212,
   "category": "allgemein",
   "label": "Frage 212",
-  "questionImage": "assets/images/q212.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Bundesstaat Deutschland",
@@ -5509,13 +5720,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie heißt Deutschland mit vollem Namen ?"
+  "questionText": "Wie heißt Deutschland mit vollem Namen?",
+  "pictorial": false
  },
  {
   "id": 213,
   "category": "allgemein",
   "label": "Frage 213",
-  "questionImage": "assets/images/q213.png",
+  "questionImage": null,
   "options": [
    {
     "text": "70 Millionen",
@@ -5535,13 +5747,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie viele Einwohner hat Deutschland ?"
+  "questionText": "Wie viele Einwohner hat Deutschland?",
+  "pictorial": false
  },
  {
   "id": 214,
   "category": "allgemein",
   "label": "Frage 214",
-  "questionImage": "assets/images/q214.png",
+  "questionImage": null,
   "options": [
    {
     "text": "schwarz-rot-gold",
@@ -5561,13 +5774,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welche Farben hat die deutsche Hagge?"
+  "questionText": "Welche Farben hat die deutsche Flagge?",
+  "pictorial": false
  },
  {
   "id": 215,
   "category": "allgemein",
   "label": "Frage 215",
-  "questionImage": "assets/images/q215.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Gerhard Schröder",
@@ -5587,7 +5801,8 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer wird als „ Kanzler der Deutschen Einheit\" bezeichnet ?"
+  "questionText": "Wer wird als „Kanzler der Deutschen Einheit“ bezeichnet?",
+  "pictorial": false
  },
  {
   "id": 216,
@@ -5613,13 +5828,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?"
+  "questionText": "Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?",
+  "pictorial": true
  },
  {
   "id": 217,
   "category": "allgemein",
   "label": "Frage 217",
-  "questionImage": "assets/images/q217.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1919 bis 1927",
@@ -5639,13 +5855,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?"
+  "questionText": "In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?",
+  "pictorial": false
  },
  {
   "id": 218,
   "category": "allgemein",
   "label": "Frage 218",
-  "questionImage": "assets/images/q218.png",
+  "questionImage": null,
   "options": [
    {
     "text": "4",
@@ -5665,13 +5882,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?"
+  "questionText": "Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?",
+  "pictorial": false
  },
  {
   "id": 219,
   "category": "allgemein",
   "label": "Frage 219",
-  "questionImage": "assets/images/q219.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1933",
@@ -5691,13 +5909,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Die Bundesrepublik Deutschland hat die Grenzen von heute seit ..."
+  "questionText": "Die Bundesrepublik Deutschland hat die Grenzen von heute seit …",
+  "pictorial": false
  },
  {
   "id": 220,
   "category": "allgemein",
   "label": "Frage 220",
-  "questionImage": "assets/images/q220.png",
+  "questionImage": null,
   "options": [
    {
     "text": "an das Ende des Zweiten Weltkrieges",
@@ -5717,13 +5936,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag ?"
+  "questionText": "Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag?",
+  "pictorial": false
  },
  {
   "id": 221,
   "category": "allgemein",
   "label": "Frage 221",
-  "questionImage": "assets/images/q221.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Deutsche können in viele Länder Europas ohne Passkontrolle reisen.",
@@ -5743,13 +5963,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das"
+  "questionText": "Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das",
+  "pictorial": false
  },
  {
   "id": 222,
   "category": "allgemein",
   "label": "Frage 222",
-  "questionImage": "assets/images/q222.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ungarn",
@@ -5769,13 +5990,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches Land ist ein Nachbarland von Deutschland?"
+  "questionText": "Welches Land ist ein Nachbarland von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 223,
   "category": "allgemein",
   "label": "Frage 223",
-  "questionImage": "assets/images/q223.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Rumänien",
@@ -5795,13 +6017,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Land ist ein Nachbarland von Deutschland?"
+  "questionText": "Welches Land ist ein Nachbarland von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 224,
   "category": "allgemein",
   "label": "Frage 224",
-  "questionImage": "assets/images/q224.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Europäische Unternehmen",
@@ -5821,13 +6044,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was bedeutet die Abkürzung EU?"
+  "questionText": "Was bedeutet die Abkürzung EU?",
+  "pictorial": false
  },
  {
   "id": 225,
   "category": "allgemein",
   "label": "Frage 225",
-  "questionImage": "assets/images/q225.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Tschechien",
@@ -5847,7 +6071,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?"
+  "questionText": "In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?",
+  "pictorial": false
  },
  {
   "id": 226,
@@ -5873,13 +6098,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welche ist die Flagge der Europäischen Union?"
+  "questionText": "Welche ist die Flagge der Europäischen Union?",
+  "pictorial": true
  },
  {
   "id": 227,
   "category": "allgemein",
   "label": "Frage 227",
-  "questionImage": "assets/images/q227.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Finnland",
@@ -5899,13 +6125,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welches Land ist ein Nachbarland von Deutschland?"
+  "questionText": "Welches Land ist ein Nachbarland von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 228,
   "category": "allgemein",
   "label": "Frage 228",
-  "questionImage": "assets/images/q228.png",
+  "questionImage": null,
   "options": [
    {
     "text": "NATO-Osterweiterung",
@@ -5925,13 +6152,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?"
+  "questionText": "Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?",
+  "pictorial": false
  },
  {
   "id": 229,
   "category": "allgemein",
   "label": "Frage 229",
-  "questionImage": "assets/images/q229.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Spanien",
@@ -5951,13 +6179,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches Land ist ein Nachbarland von Deutschland?"
+  "questionText": "Welches Land ist ein Nachbarland von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 230,
   "category": "allgemein",
   "label": "Frage 230",
-  "questionImage": "assets/images/q230.png",
+  "questionImage": null,
   "options": [
    {
     "text": "5 Jahre.",
@@ -5977,13 +6206,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Das Europäische Parlament wird regelmäßig gewählt, nämlich alle"
+  "questionText": "Das Europäische Parlament wird regelmäßig gewählt, nämlich alle",
+  "pictorial": false
  },
  {
   "id": 231,
   "category": "allgemein",
   "label": "Frage 231",
-  "questionImage": "assets/images/q231.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Damit sind amerikanische Einwanderer in Europa gemeint.",
@@ -6003,13 +6233,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was bedeutet der Begriff „ europäische Integration\" ?"
+  "questionText": "Was bedeutet der Begriff „europäische Integration“?",
+  "pictorial": false
  },
  {
   "id": 232,
   "category": "allgemein",
   "label": "Frage 232",
-  "questionImage": "assets/images/q232.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Europäische Kommission",
@@ -6029,13 +6260,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wer wird bei der Europawahl gewähl?"
+  "questionText": "Wer wird bei der Europawahl gewählt?",
+  "pictorial": false
  },
  {
   "id": 233,
   "category": "allgemein",
   "label": "Frage 233",
-  "questionImage": "assets/images/q233.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Tschechien",
@@ -6055,7 +6287,8 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welches Land ist ein Nachbarland von Deutschland?"
+  "questionText": "Welches Land ist ein Nachbarland von Deutschland?",
+  "pictorial": false
  },
  {
   "id": 234,
@@ -6081,7 +6314,8 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wo ist ein Sitz des Europäischen Parlaments?"
+  "questionText": "Wo ist ein Sitz des Europäischen Parlaments?",
+  "pictorial": false
  },
  {
   "id": 235,
@@ -6107,13 +6341,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Der französische Staatspräsident Francois Mitterrand und der deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?"
+  "questionText": "Der französische Staatspräsident Francois Mitterrand und der deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?",
+  "pictorial": true
  },
  {
   "id": 236,
   "category": "allgemein",
   "label": "Frage 236",
-  "questionImage": "assets/images/q236.png",
+  "questionImage": null,
   "options": [
    {
     "text": "21",
@@ -6133,13 +6368,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie viele Mitgliedstaaten hat die EU heute ?"
+  "questionText": "Wie viele Mitgliedstaaten hat die EU heute?",
+  "pictorial": false
  },
  {
   "id": 237,
   "category": "allgemein",
   "label": "Frage 237",
-  "questionImage": "assets/images/q237.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Beitritt Deutschlands zur NATO",
@@ -6159,13 +6395,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "2007 wurde das 50-jährige Jubiläum der „Römischen VeHräge\" gefeieH. Was war der Inhalt der Vetträge ?"
+  "questionText": "2007 wurde das 50-jährige Jubiläum der „Römischen Verträge“ gefeiert. Was war der Inhalt der Verträge?",
+  "pictorial": false
  },
  {
   "id": 238,
   "category": "allgemein",
   "label": "Frage 238",
-  "questionImage": "assets/images/q238.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Paris, London und Den Haag",
@@ -6185,13 +6422,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "An welchen Orten arbeitet das Europäische Parlament?"
+  "questionText": "An welchen Orten arbeitet das Europäische Parlament?",
+  "pictorial": false
  },
  {
   "id": 239,
   "category": "allgemein",
   "label": "Frage 239",
-  "questionImage": "assets/images/q239.png",
+  "questionImage": null,
   "options": [
    {
     "text": "durch die \"Hamburger Verträge\"",
@@ -6211,13 +6449,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsg emeinschaft zusammen ?"
+  "questionText": "Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?",
+  "pictorial": false
  },
  {
   "id": 240,
   "category": "allgemein",
   "label": "Frage 240",
-  "questionImage": "assets/images/q240.png",
+  "questionImage": null,
   "options": [
    {
     "text": "1995",
@@ -6237,13 +6476,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Seit wann bezahlt man in Deutschland mit dem Euro in bar ?"
+  "questionText": "Seit wann bezahlt man in Deutschland mit dem Euro in bar?",
+  "pictorial": false
  },
  {
   "id": 241,
   "category": "allgemein",
   "label": "Frage 241",
-  "questionImage": "assets/images/q241.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie muss an ihre Krankenkasse schreiben.",
@@ -6263,13 +6503,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Frau Seger bekommt ein Kind. Was muss sie tun um Elterngeld zu erhalten?"
+  "questionText": "Frau Seger bekommt ein Kind. Was muss sie tun um Elterngeld zu erhalten?",
+  "pictorial": false
  },
  {
   "id": 242,
   "category": "allgemein",
   "label": "Frage 242",
-  "questionImage": "assets/images/q242.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Staat",
@@ -6289,13 +6530,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?"
+  "questionText": "Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?",
+  "pictorial": false
  },
  {
   "id": 243,
   "category": "allgemein",
   "label": "Frage 243",
-  "questionImage": "assets/images/q243.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie müssen die Demonstration anmelden.",
@@ -6315,13 +6557,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?"
+  "questionText": "Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?",
+  "pictorial": false
  },
  {
   "id": 244,
   "category": "allgemein",
   "label": "Frage 244",
-  "questionImage": "assets/images/q244.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Abitur",
@@ -6341,13 +6584,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welchen Schulabschluss braucht man normalenveise, um an einer Universität in Deutschland ein Studium zu beginnen?"
+  "questionText": "Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?",
+  "pictorial": false
  },
  {
   "id": 245,
   "category": "allgemein",
   "label": "Frage 245",
-  "questionImage": "assets/images/q245.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Hans (20 Jahre) und Marie (19 Jahre)",
@@ -6367,13 +6611,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wer darf in Deutschland nicht als Paar zusammenleben?"
+  "questionText": "Wer darf in Deutschland nicht als Paar zusammenleben?",
+  "pictorial": false
  },
  {
   "id": 246,
   "category": "allgemein",
   "label": "Frage 246",
-  "questionImage": "assets/images/q246.png",
+  "questionImage": null,
   "options": [
    {
     "text": "16",
@@ -6393,13 +6638,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ab welchem Alter ist man in Deutschland volljährig ?"
+  "questionText": "Ab welchem Alter ist man in Deutschland volljährig?",
+  "pictorial": false
  },
  {
   "id": 247,
   "category": "allgemein",
   "label": "Frage 247",
-  "questionImage": "assets/images/q247.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Elternzeit",
@@ -6419,13 +6665,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?"
+  "questionText": "Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?",
+  "pictorial": false
  },
  {
   "id": 248,
   "category": "allgemein",
   "label": "Frage 248",
-  "questionImage": "assets/images/q248.png",
+  "questionImage": null,
   "options": [
    {
     "text": "des Staates.",
@@ -6445,13 +6692,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Die Erziehung der Kinder in Deutschland ist vor allem Aufgabe ."
+  "questionText": "Die Erziehung der Kinder in Deutschland ist vor allem Aufgabe …",
+  "pictorial": false
  },
  {
   "id": 249,
   "category": "allgemein",
   "label": "Frage 249",
-  "questionImage": "assets/images/q249.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Staat",
@@ -6471,13 +6719,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?"
+  "questionText": "Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?",
+  "pictorial": false
  },
  {
   "id": 250,
   "category": "allgemein",
   "label": "Frage 250",
-  "questionImage": "assets/images/q250.png",
+  "questionImage": null,
   "options": [
    {
     "text": "katholisch ist.",
@@ -6497,13 +6746,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man ..."
+  "questionText": "In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man …",
+  "pictorial": false
  },
  {
   "id": 251,
   "category": "allgemein",
   "label": "Frage 251",
-  "questionImage": "assets/images/q251.png",
+  "questionImage": null,
   "options": [
    {
     "text": "geht das niemanden etwas an.",
@@ -6523,13 +6773,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wenn man in Deutschland ein Kind schlägt"
+  "questionText": "Wenn man in Deutschland ein Kind schlägt",
+  "pictorial": false
  },
  {
   "id": 252,
   "category": "allgemein",
   "label": "Frage 252",
-  "questionImage": "assets/images/q252.png",
+  "questionImage": null,
   "options": [
    {
     "text": "darf man zur gleichen Zeit nur mit einem Partner / einer Partnerin verheiratet sein.",
@@ -6549,13 +6800,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "In Deutschland"
+  "questionText": "In Deutschland …",
+  "pictorial": false
  },
  {
   "id": 253,
   "category": "allgemein",
   "label": "Frage 253",
-  "questionImage": "assets/images/q253.png",
+  "questionImage": null,
   "options": [
    {
     "text": "beim Einwohnermeldeamt",
@@ -6575,13 +6827,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?"
+  "questionText": "Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?",
+  "pictorial": false
  },
  {
   "id": 254,
   "category": "allgemein",
   "label": "Frage 254",
-  "questionImage": "assets/images/q254.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Der Scheidungsprozess dauert ein Jahr",
@@ -6601,13 +6854,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjaht' einhalten. Was bedeutet das?"
+  "questionText": "In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjahr“ einhalten. Was bedeutet das?",
+  "pictorial": false
  },
  {
   "id": 255,
   "category": "allgemein",
   "label": "Frage 255",
-  "questionImage": "assets/images/q255.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ordnungsamt.",
@@ -6627,13 +6881,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom ."
+  "questionText": "Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …",
+  "pictorial": false
  },
  {
   "id": 256,
   "category": "allgemein",
   "label": "Frage 256",
-  "questionImage": "assets/images/q256.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Erlaubnis der Polizei",
@@ -6653,13 +6908,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen . Was braucht es dazu unbedingt?"
+  "questionText": "Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?",
+  "pictorial": false
  },
  {
   "id": 257,
   "category": "allgemein",
   "label": "Frage 257",
-  "questionImage": "assets/images/q257.png",
+  "questionImage": null,
   "options": [
    {
     "text": "einer Hochschule.",
@@ -6679,13 +6935,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Eine envachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an ..."
+  "questionText": "Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …",
+  "pictorial": false
  },
  {
   "id": 258,
   "category": "allgemein",
   "label": "Frage 258",
-  "questionImage": "assets/images/q258.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Es entscheidet, welche Schule das Kind besucht.",
@@ -6705,13 +6962,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was darf das Jugendamt in Deutschland?"
+  "questionText": "Was darf das Jugendamt in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 259,
   "category": "allgemein",
   "label": "Frage 259",
-  "questionImage": "assets/images/q259.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Rentenberechnung.",
@@ -6731,13 +6989,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der ..."
+  "questionText": "Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der …",
+  "pictorial": false
  },
  {
   "id": 260,
   "category": "allgemein",
   "label": "Frage 260",
-  "questionImage": "assets/images/q260.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Recht auf unbegrenzte Freizeit.",
@@ -6757,13 +7016,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "In Deutschland hat ein Kind in der Schule ."
+  "questionText": "In Deutschland hat ein Kind in der Schule …",
+  "pictorial": false
  },
  {
   "id": 261,
   "category": "allgemein",
   "label": "Frage 261",
-  "questionImage": "assets/images/q261.png",
+  "questionImage": null,
   "options": [
    {
     "text": "einer Hochschule",
@@ -6783,13 +7043,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An ."
+  "questionText": "Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …",
+  "pictorial": false
  },
  {
   "id": 262,
   "category": "allgemein",
   "label": "Frage 262",
-  "questionImage": "assets/images/q262.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Niemand darf z.B. wegen einer Behinderung benachteiligt werden.",
@@ -6809,13 +7070,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Was bedeutet in Deutschland der Grundsat der Gleichbehandlung?"
+  "questionText": "Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?",
+  "pictorial": false
  },
  {
   "id": 263,
   "category": "allgemein",
   "label": "Frage 263",
-  "questionImage": "assets/images/q263.png",
+  "questionImage": null,
   "options": [
    {
     "text": "werden bestraft.",
@@ -6835,13 +7097,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesete verstoßen"
+  "questionText": "In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesetze verstoßen",
+  "pictorial": false
  },
  {
   "id": 264,
   "category": "allgemein",
   "label": "Frage 264",
-  "questionImage": "assets/images/q264.png",
+  "questionImage": null,
   "options": [
    {
     "text": "am Rosenmontag",
@@ -6861,13 +7124,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?"
+  "questionText": "Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?",
+  "pictorial": false
  },
  {
   "id": 265,
   "category": "allgemein",
   "label": "Frage 265",
-  "questionImage": "assets/images/q265.png",
+  "questionImage": null,
   "options": [
    {
     "text": "zum Einwohnermeldeamt",
@@ -6887,13 +7151,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?"
+  "questionText": "Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?",
+  "pictorial": false
  },
  {
   "id": 266,
   "category": "allgemein",
   "label": "Frage 266",
-  "questionImage": "assets/images/q266.png",
+  "questionImage": null,
   "options": [
    {
     "text": "wenn die Sonne untergeht",
@@ -6913,13 +7178,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wann beginnt die gesetzliche Nachtruhe in Deutschland?"
+  "questionText": "Wann beginnt die gesetzliche Nachtruhe in Deutschland?",
+  "pictorial": false
  },
  {
   "id": 267,
   "category": "allgemein",
   "label": "Frage 267",
-  "questionImage": "assets/images/q267.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie müssen die Entscheidung der volljährigen Tochter respektieren.",
@@ -6939,13 +7205,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?"
+  "questionText": "Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?",
+  "pictorial": false
  },
  {
   "id": 268,
   "category": "allgemein",
   "label": "Frage 268",
-  "questionImage": "assets/images/q268.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann.",
@@ -6965,13 +7232,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Eine junge Frau will den Führerschein machen . Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?"
+  "questionText": "Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?",
+  "pictorial": false
  },
  {
   "id": 269,
   "category": "allgemein",
   "label": "Frage 269",
-  "questionImage": "assets/images/q269.png",
+  "questionImage": null,
   "options": [
    {
     "text": "monatliches Taschengeld.",
@@ -6991,13 +7259,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf ..."
+  "questionText": "In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf …",
+  "pictorial": false
  },
  {
   "id": 270,
   "category": "allgemein",
   "label": "Frage 270",
-  "questionImage": "assets/images/q270.png",
+  "questionImage": null,
   "options": [
    {
     "text": "für den Religionsunterricht.",
@@ -7017,13 +7286,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Volkshochschule in Deutschland ist eine Einrichtung"
+  "questionText": "Die Volkshochschule in Deutschland ist eine Einrichtung",
+  "pictorial": false
  },
  {
   "id": 271,
   "category": "allgemein",
   "label": "Frage 271",
-  "questionImage": "assets/images/q271.png",
+  "questionImage": null,
   "options": [
    {
     "text": "bunte Eier verstecken",
@@ -7043,13 +7313,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was ist in Deutschland ein Brauch zu Weihnachten?"
+  "questionText": "Was ist in Deutschland ein Brauch zu Weihnachten?",
+  "pictorial": false
  },
  {
   "id": 272,
   "category": "allgemein",
   "label": "Frage 272",
-  "questionImage": "assets/images/q272.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Mann und Frau sind geschieden und leben mit neuen Partnern zusammen.",
@@ -7069,13 +7340,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welche Lebensform ist in Deutschland nicht erlaubt ?"
+  "questionText": "Welche Lebensform ist in Deutschland nicht erlaubt?",
+  "pictorial": false
  },
  {
   "id": 273,
   "category": "allgemein",
   "label": "Frage 273",
-  "questionImage": "assets/images/q273.png",
+  "questionImage": null,
   "options": [
    {
     "text": "zum Arzt / zur Ärztin.",
@@ -7095,13 +7367,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Bei Erziehungsproblemen gehen Sie in Deutschland ."
+  "questionText": "Bei Erziehungsproblemen gehen Sie in Deutschland …",
+  "pictorial": false
  },
  {
   "id": 274,
   "category": "allgemein",
   "label": "Frage 274",
-  "questionImage": "assets/images/q274.png",
+  "questionImage": null,
   "options": [
    {
     "text": "das Schweigerecht",
@@ -7121,13 +7394,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?"
+  "questionText": "Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?",
+  "pictorial": false
  },
  {
   "id": 275,
   "category": "allgemein",
   "label": "Frage 275",
-  "questionImage": "assets/images/q275.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Einwilligung der Eltern",
@@ -7147,13 +7421,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was braucht man in Deutschland für eine Ehescheidung ?"
+  "questionText": "Was braucht man in Deutschland für eine Ehescheidung?",
+  "pictorial": false
  },
  {
   "id": 276,
   "category": "allgemein",
   "label": "Frage 276",
-  "questionImage": "assets/images/q276.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ich kann nichts tun.",
@@ -7173,13 +7448,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Was sollten Sie tun, wenn Sie von Ihrem Ansprechpartner / Ihrer Ansprechpartnerin in einer deutschen Behörde schlecht behandelt werden?"
+  "questionText": "Was sollten Sie tun, wenn Sie von Ihrem Ansprechpartner / Ihrer Ansprechpartnerin in einer deutschen Behörde schlecht behandelt werden?",
+  "pictorial": false
  },
  {
   "id": 277,
   "category": "allgemein",
   "label": "Frage 277",
-  "questionImage": "assets/images/q277.png",
+  "questionImage": null,
   "options": [
    {
     "text": "kein Englisch spricht.",
@@ -7199,13 +7475,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Eine Frau, die ein zweijähriges Kind hat bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung ? Sie bekommt die Stelle nur deshalb nicht, weil sie ."
+  "questionText": "Eine Frau, die ein zweijähriges Kind hat bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung? Sie bekommt die Stelle nur deshalb nicht, weil sie …",
+  "pictorial": false
  },
  {
   "id": 278,
   "category": "allgemein",
   "label": "Frage 278",
-  "questionImage": "assets/images/q278.png",
+  "questionImage": null,
   "options": [
    {
     "text": "im Rollstuhl sitzt.",
@@ -7225,13 +7502,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung ? Er bekommt die Stelle nur deshalb nicht, weil er ..."
+  "questionText": "Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil er …",
+  "pictorial": false
  },
  {
   "id": 279,
   "category": "allgemein",
   "label": "Frage 279",
-  "questionImage": "assets/images/q279.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Regeln für die Benutzung öffentlicher Verkehrsmittel.",
@@ -7251,13 +7529,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung\" . Was steht in einer solchen „Hausordnung\"? Sie nennt ..."
+  "questionText": "In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung“. Was steht in einer solchen „Hausordnung“? Sie nennt …",
+  "pictorial": false
  },
  {
   "id": 280,
   "category": "allgemein",
   "label": "Frage 280",
-  "questionImage": "assets/images/q280.png",
+  "questionImage": null,
   "options": [
    {
     "text": "nichts machen.",
@@ -7277,13 +7556,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie ."
+  "questionText": "Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie …",
+  "pictorial": false
  },
  {
   "id": 281,
   "category": "allgemein",
   "label": "Frage 281",
-  "questionImage": "assets/images/q281.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Meinungsfreiheit.",
@@ -7303,13 +7583,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verlett ? Das Recht auf ..."
+  "questionText": "Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verletzt? Das Recht auf …",
+  "pictorial": false
  },
  {
   "id": 282,
   "category": "allgemein",
   "label": "Frage 282",
-  "questionImage": "assets/images/q282.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Vereinstrainer / Vereinstrainerin",
@@ -7329,13 +7610,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welches Ehrenamt müssen deutsche Staatsbürger/ Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden?"
+  "questionText": "Welches Ehrenamt müssen deutsche Staatsbürger/ Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden?",
+  "pictorial": false
  },
  {
   "id": 283,
   "category": "allgemein",
   "label": "Frage 283",
-  "questionImage": "assets/images/q283.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ich lasse die Rechnung liegen.",
@@ -7355,13 +7637,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?"
+  "questionText": "Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?",
+  "pictorial": false
  },
  {
   "id": 284,
   "category": "allgemein",
   "label": "Frage 284",
-  "questionImage": "assets/images/q284.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Es ist egal, was man lernt.",
@@ -7381,13 +7664,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?"
+  "questionText": "Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?",
+  "pictorial": false
  },
  {
   "id": 285,
   "category": "allgemein",
   "label": "Frage 285",
-  "questionImage": "assets/images/q285.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Lohnsteuer",
@@ -7407,13 +7691,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?"
+  "questionText": "Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?",
+  "pictorial": false
  },
  {
   "id": 286,
   "category": "allgemein",
   "label": "Frage 286",
-  "questionImage": "assets/images/q286.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Betriebsrat",
@@ -7433,13 +7718,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Welche Organisation in einer Firma hilft den Arbeitnehmern und Arbeitnehmerinnen bei Problemen mit dem Arbeitgeber / der Arbeitgeberin?"
+  "questionText": "Welche Organisation in einer Firma hilft den Arbeitnehmern und Arbeitnehmerinnen bei Problemen mit dem Arbeitgeber / der Arbeitgeberin?",
+  "pictorial": false
  },
  {
   "id": 287,
   "category": "allgemein",
   "label": "Frage 287",
-  "questionImage": "assets/images/q287.png",
+  "questionImage": null,
   "options": [
    {
     "text": "die Gehaltszahlungen",
@@ -7459,7 +7745,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Sie möchten bei einer Firma in Deutschland Ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?"
+  "questionText": "Sie möchten bei einer Firma in Deutschland Ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?",
+  "pictorial": false
  },
  {
   "id": 288,
@@ -7485,13 +7772,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Woraus begründet sich Deutschlands besondere Verantwortung für Israel?"
+  "questionText": "Woraus begründet sich Deutschlands besondere Verantwortung für Israel?",
+  "pictorial": false
  },
  {
   "id": 289,
   "category": "allgemein",
   "label": "Frage 289",
-  "questionImage": "assets/images/q289.png",
+  "questionImage": null,
   "options": [
    {
     "text": "seine Deutschkenntnisse zu gering sind.",
@@ -7511,13 +7799,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung ? Er bekommt die Stelle nur deshalb nicht, weil ..."
+  "questionText": "Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil …",
+  "pictorial": false
  },
  {
   "id": 290,
   "category": "allgemein",
   "label": "Frage 290",
-  "questionImage": "assets/images/q290.png",
+  "questionImage": null,
   "options": [
    {
     "text": "eine Anzeige schreiben",
@@ -7537,13 +7826,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?"
+  "questionText": "Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?",
+  "pictorial": false
  },
  {
   "id": 291,
   "category": "allgemein",
   "label": "Frage 291",
-  "questionImage": "assets/images/q291.png",
+  "questionImage": null,
   "options": [
    {
     "text": "es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.",
@@ -7563,13 +7853,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört odernicht? Weil ..."
+  "questionText": "Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …",
+  "pictorial": false
  },
  {
   "id": 292,
   "category": "allgemein",
   "label": "Frage 292",
-  "questionImage": "assets/images/q292.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Es dürfen keine Moscheen gebaut werden.",
@@ -7589,13 +7880,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?"
+  "questionText": "Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?",
+  "pictorial": false
  },
  {
   "id": 293,
   "category": "allgemein",
   "label": "Frage 293",
-  "questionImage": "assets/images/q293.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Kürbisse vor die Tür stellen",
@@ -7615,13 +7907,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Was ist in Deutschland ein Brauch an Ostern ?"
+  "questionText": "Was ist in Deutschland ein Brauch an Ostern?",
+  "pictorial": false
  },
  {
   "id": 294,
   "category": "allgemein",
   "label": "Frage 294",
-  "questionImage": "assets/images/q294.png",
+  "questionImage": null,
   "options": [
    {
     "text": "christlicher Feiertag.",
@@ -7641,13 +7934,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Pfingsten ist ein ..."
+  "questionText": "Pfingsten ist ein …",
+  "pictorial": false
  },
  {
   "id": 295,
   "category": "allgemein",
   "label": "Frage 295",
-  "questionImage": "assets/images/q295.png",
+  "questionImage": null,
   "options": [
    {
     "text": "der Hinduismus",
@@ -7667,13 +7961,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welche Religion hat die europäische und deutsche Kultur geprägt?"
+  "questionText": "Welche Religion hat die europäische und deutsche Kultur geprägt?",
+  "pictorial": false
  },
  {
   "id": 296,
   "category": "allgemein",
   "label": "Frage 296",
-  "questionImage": "assets/images/q296.png",
+  "questionImage": null,
   "options": [
    {
     "text": "den Buß- und Bettag.",
@@ -7693,13 +7988,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "In Deutschland nennt man die letten vier Wochen vor Weihnachten"
+  "questionText": "In Deutschland nennt man die letzten vier Wochen vor Weihnachten",
+  "pictorial": false
  },
  {
   "id": 297,
   "category": "allgemein",
   "label": "Frage 297",
-  "questionImage": "assets/images/q297.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Italien",
@@ -7719,13 +8015,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Aus welchem Land sind die meisten Migranten / Migrantinnen nach Deutschland gekommen?"
+  "questionText": "Aus welchem Land sind die meisten Migranten / Migrantinnen nach Deutschland gekommen?",
+  "pictorial": false
  },
  {
   "id": 298,
   "category": "allgemein",
   "label": "Frage 298",
-  "questionImage": "assets/images/q298.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Vietnam, Polen, Mosambik.",
@@ -7745,13 +8042,14 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "In der DDR lebten vor allem Migranten aus ."
+  "questionText": "In der DDR lebten vor allem Migranten aus …",
+  "pictorial": false
  },
  {
   "id": 299,
   "category": "allgemein",
   "label": "Frage 299",
-  "questionImage": "assets/images/q299.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Schwarzarbeiter / Schwarzarbeiterinnen.",
@@ -7771,13 +8069,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ausländische Arbeitnehmer und Arbeitnehmerinnen, die in den 50er- und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man ..."
+  "questionText": "Ausländische Arbeitnehmer und Arbeitnehmerinnen, die in den 50er- und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …",
+  "pictorial": false
  },
  {
   "id": 300,
   "category": "allgemein",
   "label": "Frage 300",
-  "questionImage": "assets/images/q300.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Italien",
@@ -7797,7 +8096,8 @@
    }
   ],
   "correctIndex": 0,
-  "questionText": "Aus welchem Land kamen die ersten Gastarbeiter / Gastarbeiterinnen in die Bundesrepublik Deutschland?"
+  "questionText": "Aus welchem Land kamen die ersten Gastarbeiter / Gastarbeiterinnen in die Bundesrepublik Deutschland?",
+  "pictorial": false
  },
  {
   "id": 301,
@@ -7823,13 +8123,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches Wappen gehört zum Bundesland SachsenAnhalt?"
+  "questionText": "Welches Wappen gehört zum Bundesland Sachsen-Anhalt?",
+  "pictorial": true
  },
  {
   "id": 302,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 2",
-  "questionImage": "assets/images/q302.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Ammerland",
@@ -7849,13 +8150,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Welches ist ein Landkreis in Sachsen-Anhalt?"
+  "questionText": "Welches ist ein Landkreis in Sachsen-Anhalt?",
+  "pictorial": false
  },
  {
   "id": 303,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 3",
-  "questionImage": "assets/images/q303.png",
+  "questionImage": null,
   "options": [
    {
     "text": "3",
@@ -7875,13 +8177,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Für wie viele Jahre wird der Landtag in Sachsen -Anhalt gewählt?"
+  "questionText": "Für wie viele Jahre wird der Landtag in Sachsen-Anhalt gewählt?",
+  "pictorial": false
  },
  {
   "id": 304,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 4",
-  "questionImage": "assets/images/q304.png",
+  "questionImage": null,
   "options": [
    {
     "text": "14",
@@ -7901,13 +8204,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Ab welchem Alter darf man in Sachsen -Anhalt bei Kommunalwahlen wählen?"
+  "questionText": "Ab welchem Alter darf man in Sachsen-Anhalt bei Kommunalwahlen wählen?",
+  "pictorial": false
  },
  {
   "id": 305,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 5",
-  "questionImage": "assets/images/q305.png",
+  "questionImage": null,
   "options": [
    {
     "text": "blau-weiß-rot",
@@ -7927,13 +8231,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welche Farben hat die Landesflagge von"
+  "questionText": "Welche Farben hat die Landesflagge von Sachsen-Anhalt?",
+  "pictorial": false
  },
  {
   "id": 306,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 6",
-  "questionImage": "assets/images/q306.png",
+  "questionImage": null,
   "options": [
    {
     "text": "bei den Kirchen",
@@ -7953,13 +8258,14 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Wo können Sie sich in Sachsen-Anhalt über politische Themen informieren?"
+  "questionText": "Wo können Sie sich in Sachsen-Anhalt über politische Themen informieren?",
+  "pictorial": false
  },
  {
   "id": 307,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 7",
-  "questionImage": "assets/images/q307.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Halle.",
@@ -7979,7 +8285,8 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Die Landeshauptstadt von SachsenAnhalt heißt ..."
+  "questionText": "Die Landeshauptstadt von Sachsen-Anhalt heißt …",
+  "pictorial": false
  },
  {
   "id": 308,
@@ -8005,13 +8312,14 @@
    }
   ],
   "correctIndex": 2,
-  "questionText": "Welches Bundesland ist SachseMnhalt?"
+  "questionText": "Welches Bundesland ist Sachsen-Anhalt?",
+  "pictorial": true
  },
  {
   "id": 309,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 9",
-  "questionImage": "assets/images/q309.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Erster Minister/ Erste Ministerin",
@@ -8031,13 +8339,14 @@
    }
   ],
   "correctIndex": 3,
-  "questionText": "Wie nennt man den Regierungschef/ die Regierungschefin in Sachsen-Anhalt?"
+  "questionText": "Wie nennt man den Regierungschef/ die Regierungschefin in Sachsen-Anhalt?",
+  "pictorial": false
  },
  {
   "id": 310,
   "category": "sachsen-anhalt",
   "label": "Sachsen-Anhalt 10",
-  "questionImage": "assets/images/q310.png",
+  "questionImage": null,
   "options": [
    {
     "text": "Justizminister / Justizministerin",
@@ -8057,6 +8366,7 @@
    }
   ],
   "correctIndex": 1,
-  "questionText": "Welchen Minister / welche Ministerin hat Sachsen -Anhalt nicht?"
+  "questionText": "Welchen Minister / welche Ministerin hat Sachsen-Anhalt nicht?",
+  "pictorial": false
  }
 ]
