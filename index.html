@@ -25,6 +25,8 @@
           <option value="allgemein">Allgemein (1–300)</option>
           <option value="sachsen-anhalt">Sachsen-Anhalt</option>
           <option value="marked">Markiert</option>
+          <option value="read">Gelesen</option>
+          <option value="unread">Ungelesen</option>
           <option value="wrong">Falsch beantwortet</option>
           <option value="unanswered">Unbeantwortet</option>
         </select>
@@ -37,6 +39,7 @@
       <div class="card-head">
         <span class="badge" id="label"></span>
         <span class="pos" id="pos"></span>
+        <button id="read" class="mark readbtn" aria-pressed="false" title="Gelesen (G)"></button>
         <button id="mark" class="mark" aria-pressed="false" title="Markieren (M)">☆ Markieren</button>
       </div>
       <img id="qimg" class="qimg" alt="">
@@ -44,7 +47,7 @@
       <ol class="answers" id="answers"></ol>
       <div class="nav">
         <button id="prev" class="ghost">← Zurück</button>
-        <span class="hint">Tasten: 1–4 Antwort · ← → Navigation · M markieren</span>
+        <span class="hint">Tasten: 1–4 Antwort · ← → Navigation · M markieren · G gelesen</span>
         <button id="next">Weiter →</button>
       </div>
     </article>
@@ -59,6 +62,8 @@
         <option value="allgemein">Allgemein</option>
         <option value="sachsen-anhalt">Sachsen-Anhalt</option>
         <option value="marked">Markiert</option>
+        <option value="read">Gelesen</option>
+        <option value="unread">Ungelesen</option>
         <option value="wrong">Falsch</option>
         <option value="unanswered">Unbeantwortet</option>
       </select>

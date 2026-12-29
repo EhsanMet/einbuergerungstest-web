@@ -4,6 +4,8 @@ const $ = id => document.getElementById(id);
 let Q = [];
 let state = JSON.parse(localStorage.getItem(KEY) || '{}');
 state.answers ||= {}; state.marked ||= []; state.last ||= null;
+const DEFAULT_READ = Array.from({ length: 50 }, (_, i) => i + 1);
+state.read ||= DEFAULT_READ.slice();
 const save = () => localStorage.setItem(KEY, JSON.stringify(state));
 
 let queue = [], idx = 0;
@@ -14,6 +16,8 @@ const status = q => {
 };
 const matches = (q, f) => f === 'all' || q.category === f ||
   (f === 'marked' && state.marked.includes(q.id)) ||
+  (f === 'read' && state.read.includes(q.id)) ||
+  (f === 'unread' && !state.read.includes(q.id)) ||
   (f === 'wrong' && status(q) === 'wrong') ||
   (f === 'unanswered' && status(q) === 'unanswered');
 
@@ -21,7 +25,7 @@ function stats() {
   const ans = Q.filter(q => state.answers[q.id] !== undefined);
   const ok = ans.filter(q => status(q) === 'ok').length;
   $('stats').innerHTML = `<span>Beantwortet: ${ans.length}/${Q.length}</span><span>Richtig: ${ok}</span>` +
-    `<span>Falsch: ${ans.length - ok}</span><span>★ Markiert: ${state.marked.length}</span>`;
+    `<span>Falsch: ${ans.length - ok}</span><span>★ Markiert: ${state.marked.length}</span><span>✓ Gelesen: ${state.read.length}</span>`;
 }
 
 function buildQueue(keepId) {
@@ -43,6 +47,9 @@ function render() {
   const m = state.marked.includes(q.id);
   $('mark').textContent = m ? '★ Markiert' : '☆ Markieren';
   $('mark').setAttribute('aria-pressed', m);
+  const r = state.read.includes(q.id);
+  $('read').textContent = r ? '✓ Gelesen' : '○ Als gelesen markieren';
+  $('read').setAttribute('aria-pressed', r);
   $('qimg').hidden = !q.questionImage;
   if (q.questionImage) { $('qimg').src = q.questionImage; $('qimg').alt = q.questionText || q.label; }
   $('qtext').hidden = !!q.questionImage;
@@ -64,6 +71,11 @@ function render() {
 }
 
 function answer(q, i) { state.answers[q.id] = i; save(); render(); }
+function toggleRead(id) {
+  const k = state.read.indexOf(id);
+  k < 0 ? state.read.push(id) : state.read.splice(k, 1);
+  save(); stats();
+}
 function toggleMark(id) {
   const k = state.marked.indexOf(id);
   k < 0 ? state.marked.push(id) : state.marked.splice(k, 1);
@@ -79,6 +91,7 @@ function renderList() {
   res.forEach(q => {
     const li = document.createElement('li'), s = status(q);
     li.innerHTML = `<span class="n">${q.label}</span><span class="t"></span>` +
+      (state.read.includes(q.id) ? '<span class="s rd">gelesen</span>' : '') +
       (s !== 'unanswered' ? `<span class="s ${s === 'ok' ? 'ok' : 'bad'}">${s === 'ok' ? 'richtig' : 'falsch'}</span>` : '') +
       `<button class="st ${state.marked.includes(q.id) ? 'on' : ''}" title="Markieren">★</button>`;
     li.querySelector('.t').textContent = q.questionText || q.options.map(o => o.text).join(' · ');
@@ -105,9 +118,10 @@ $('shuffle').onchange = () => buildQueue(state.last);
 $('prev').onclick = () => { if (idx > 0) { idx--; render(); } };
 $('next').onclick = () => { if (idx < queue.length - 1) { idx++; render(); } };
 $('mark').onclick = () => { toggleMark(queue[idx].id); render(); };
+$('read').onclick = () => { toggleRead(queue[idx].id); render(); };
 $('reset').onclick = () => {
   if (confirm('Gesamten Fortschritt und alle Markierungen löschen?')) {
-    state = { answers: {}, marked: [], last: null }; save(); buildQueue();
+    state = { answers: {}, marked: [], read: DEFAULT_READ.slice(), last: null }; save(); buildQueue();
   }
 };
 $('search').oninput = renderList; $('bfilter').onchange = renderList;
@@ -118,6 +132,7 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'ArrowLeft') $('prev').click();
   else if (e.key === 'ArrowRight') $('next').click();
   else if (e.key.toLowerCase() === 'm') $('mark').click();
+  else if (e.key.toLowerCase() === 'g') $('read').click();
 });
 
 fetch('data/questions.json').then(r => r.json()).then(d => {

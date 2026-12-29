@@ -21,6 +21,9 @@ button:disabled{opacity:.4;cursor:default}
 .pos{color:var(--mute);font-size:.85rem;flex:1}
 .mark{background:#fff;color:#8a6500;border-color:var(--star)}
 .mark[aria-pressed=true]{background:var(--star);color:#222}
+.readbtn{color:#1a6b3c;border-color:var(--ok)}
+.readbtn[aria-pressed=true]{background:var(--ok);color:#fff}
+.s.rd{background:#eef2f7;color:var(--mute)}
 .qimg{max-width:100%;display:block;margin:6px 0 14px;image-rendering:auto}
 .qtext{font-size:1.15rem;font-weight:600;margin:6px 0 14px}
 .answers{list-style:none;padding:0;margin:0;display:grid;gap:8px}
