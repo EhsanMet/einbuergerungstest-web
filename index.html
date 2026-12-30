@@ -8,12 +8,14 @@
 </head>
 <body>
 <header class="top">
-  <h1>Einbürgerungstest <small>300 Fragen + Sachsen-Anhalt</small></h1>
-  <div class="stats" id="stats" aria-live="polite"></div>
-  <nav class="tabs" role="tablist">
-    <button class="tab active" data-view="practice" role="tab">Üben</button>
-    <button class="tab" data-view="browse" role="tab">Suchen &amp; Durchsuchen</button>
-  </nav>
+  <div class="top-inner">
+    <h1>Einbürgerungstest <small>300 Fragen + Sachsen-Anhalt</small></h1>
+    <div class="stats" id="stats" aria-live="polite"></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="practice" role="tab" aria-selected="true">Üben</button>
+      <button class="tab" data-view="browse" role="tab" aria-selected="false">Suchen &amp; Durchsuchen</button>
+    </nav>
+  </div>
 </header>
 
 <main>
@@ -32,11 +34,12 @@
         </select>
       </label>
       <label class="check"><input type="checkbox" id="shuffle"> Zufällige Reihenfolge</label>
-      <button id="reset" class="ghost">Fortschritt zurücksetzen</button>
-      <button id="export" class="ghost" title="Fortschritt als Datei speichern">Export</button>
-      <button id="share" class="ghost" title="Fortschritt teilen (z. B. Telegram)">Teilen</button>
-      <button id="importBtn" class="ghost" title="Fortschritt aus Datei laden">Import</button>
-      <input id="importFile" type="file" accept="application/json,.json" hidden>
+      <div class="controls-end">
+        <button id="export" class="ghost" title="Fortschritt speichern oder teilen (z. B. Telegram)">Teilen</button>
+        <button id="importBtn" class="ghost" title="Fortschritt aus Datei laden">Import</button>
+        <button id="reset" class="ghost">Zurücksetzen</button>
+        <input id="importFile" type="file" accept="application/json,.json" hidden>
+      </div>
     </div>
 
     <article class="card" id="card" hidden>
@@ -60,8 +63,8 @@
 
   <section id="browse" class="view" hidden>
     <div class="controls">
-      <input id="search" type="search" placeholder="Suche: Stichwort oder Nummer …" autocomplete="off">
-      <select id="bfilter">
+      <input id="search" type="search" placeholder="Suche: Stichwort oder Nummer …" aria-label="Suche nach Stichwort oder Nummer" autocomplete="off">
+      <select id="bfilter" aria-label="Filter">
         <option value="all">Alle</option>
         <option value="allgemein">Allgemein</option>
         <option value="sachsen-anhalt">Sachsen-Anhalt</option>

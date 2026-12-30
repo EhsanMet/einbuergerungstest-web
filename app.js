@@ -62,8 +62,8 @@ function render() {
     b.lastChild.textContent = o.text;
     if (sel !== undefined) {
       b.disabled = true;
-      if (i === q.correctIndex) b.classList.add('correct');
-      else if (i === sel) b.classList.add('wrong');
+      if (i === q.correctIndex) { b.classList.add('correct'); b.insertAdjacentHTML('beforeend', '<span class="ans-mark" aria-hidden="true">✓</span>'); }
+      else if (i === sel) { b.classList.add('wrong'); b.insertAdjacentHTML('beforeend', '<span class="ans-mark" aria-hidden="true">✗</span>'); }
     } else b.onclick = () => answer(q, i);
     li.appendChild(b); $('answers').appendChild(li);
   });
@@ -100,6 +100,9 @@ function renderList() {
       `<button class="st ${state.marked.includes(q.id) ? 'on' : ''}" title="Markieren">★</button>`;
     li.querySelector('.t').textContent = q.questionText || q.options.map(o => o.text).join(' · ');
     li.querySelector('.st').onclick = e => { e.stopPropagation(); toggleMark(q.id); e.target.classList.toggle('on'); };
+    li.tabIndex = 0;
+    li.setAttribute('role', 'button');
+    li.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openQuestion(q.id); } };
     li.onclick = () => { openQuestion(q.id); };
     $('list').appendChild(li);
   });
@@ -112,7 +115,11 @@ function openQuestion(id) {
 
 function show(v) {
   document.querySelectorAll('.view').forEach(s => s.hidden = s.id !== v);
-  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === v));
+  document.querySelectorAll('.tab').forEach(t => {
+    const active = t.dataset.view === v;
+    t.classList.toggle('active', active);
+    t.setAttribute('aria-selected', active);
+  });
   if (v === 'browse') renderList();
 }
 
@@ -128,23 +135,23 @@ $('reset').onclick = () => {
     state = { answers: {}, marked: [], read: DEFAULT_READ.slice(), last: null }; save(); buildQueue();
   }
 };
-$('export').onclick = () => {
+function downloadProgress() {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }));
   a.download = 'einbuergerungstest-fortschritt.json';
   a.click();
   URL.revokeObjectURL(a.href);
-};
-$('share').onclick = async () => {
+}
+$('export').onclick = async () => {
   const file = new File([JSON.stringify(state, null, 2)], 'einbuergerungstest-fortschritt.json', { type: 'application/json' });
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
     try {
       await navigator.share({ files: [file], title: 'Einbürgerungstest Fortschritt' });
     } catch (err) {
-      if (err.name !== 'AbortError') $('export').click();
+      if (err.name !== 'AbortError') downloadProgress();
     }
   } else {
-    $('export').click();
+    downloadProgress();
   }
 };
 $('importBtn').onclick = () => $('importFile').click();
@@ -161,6 +168,7 @@ $('importFile').onchange = e => {
       last: d.last ?? null
     };
     save(); buildQueue(state.last);
+    alert('Fortschritt erfolgreich geladen.');
   }).catch(() => alert('Ungültige Fortschrittsdatei.'))
     .finally(() => { e.target.value = ''; });
 };
